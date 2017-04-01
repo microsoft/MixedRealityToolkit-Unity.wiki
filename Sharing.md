@@ -1,6 +1,6 @@
-To better understand how to share holograms using HoloLens, please first read the [Coordinate Systems documentation](https://developer.microsoft.com/en-us/windows/holographic/coordinate_systems).
+To better understand how to share holograms using HoloLens, please first read the [Coordinate Systems documentation](https://developer.microsoft.com/en-us/windows/mixed-reality/coordinate_systems).
 
-Using [Spatial Anchors](https://developer.microsoft.com/en-us/windows/holographic/spatial_anchors) you can create common points of reference which help orient your shared experience across multiple users and devices.
+Using [Spatial Anchors](https://developer.microsoft.com/en-us/windows/mixed-reality/spatial_anchors) you can create common points of reference which help orient your shared experience across multiple users and devices.
 
 **Spatial anchors you create in your application WILL PERSIST when:**
 
