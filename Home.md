@@ -2,7 +2,7 @@
 
 ### The HoloToolkit currently requires the Unity Editor version 5.5.2f1
 
-### Download the [latest version of the HoloToolkit](https://github.com/Microsoft/HoloToolkit-Unity/releases)
+### Download the latest version of the HoloToolkit: [1.6.0](https://github.com/Microsoft/HoloToolkit-Unity/releases)
 
 ### Let's use the wiki to make it easier for developers to:
 
