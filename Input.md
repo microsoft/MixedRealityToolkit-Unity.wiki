@@ -18,7 +18,7 @@ Please read the [Gaze targeting](https://developer.microsoft.com/en-us/windows/m
 
 # Gestures
 
-Please read the [Gesture design](https://developer.microsoft.com/en-us/windows/mixed-reality/gesture_design), [Gestures](https://developer.microsoft.com/en-us/windows/mixed-reality/gestures) and [Gestures in Unity](https://developer.microsoft.com/en-us/windows/mixed-reality/gestures_in_unity) for understanding the basic concepts.
+Please read the [Gesture design](https://developer.microsoft.com/en-us/windows/mixed-reality/gesture_design), [Gestures](https://developer.microsoft.com/en-us/windows/mixed-reality/gestures) and [Gestures & Motion Controllers in Unity](https://developer.microsoft.com/en-us/windows/mixed-reality/gestures_and_motion_controllers_in_unity) for understanding the basic concepts.
 
 HoloToolkit gives you a quick and basic GestureManager script that will get you set up with the air-tap gesture.
 
