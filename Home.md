@@ -1,8 +1,8 @@
-# Welcome to the HoloToolkit-Unity wiki!
+# Welcome to the MixedRealityToolkit-Unity wiki!
 
-### The HoloToolkit currently requires the Unity Editor version 5.5.2f1
+### The MixedRealityToolkit currently recommends Unity Editor [2017.1.1p4](https://unity3d.com/unity/qa/patch-releases/2017.1.1p4) with a minimum requirement of [5.6.3p4](https://unity3d.com/unity/qa/patch-releases/5.6.3p4)
 
-### Download the latest version of the HoloToolkit: [1.5.6.0](https://github.com/Microsoft/HoloToolkit-Unity/releases)
+### Download the latest version of the MixedRealityToolkit: [2017.1.1](https://github.com/Microsoft/MixedRealityToolkit-Unity/releases)
 
 ### Let's use the wiki to make it easier for developers to:
 
@@ -12,7 +12,7 @@
 
 ### Following pages will contain information specific to HoloToolkit components:
 
-1. [Input](https://github.com/Microsoft/HoloToolkit-Unity/wiki/Input)
-2. [Sharing](https://github.com/Microsoft/HoloToolkit-Unity/wiki/Sharing)
-3. [Spatial Mapping](https://github.com/Microsoft/HoloToolkit-Unity/wiki/Spatial-Mapping)
-4. [Spatial Sound](https://github.com/Microsoft/HoloToolkit-Unity/wiki/Spatial-Sound)
+1. [Input](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/Input)
+2. [Sharing](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/Sharing)
+3. [Spatial Mapping](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/Spatial-Mapping)
+4. [Spatial Sound](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/Spatial-Sound)
