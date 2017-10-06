@@ -8,7 +8,7 @@ Download the latest version of the MixedRealityToolkit: [2017.1.1](https://githu
 
 [Installation Guide](Installation-Guide)
 
-Upgrade Guide
+[Upgrade Guide](Upgrade-Guide)
 
 ### Let's use the wiki to make it easier for developers to:
 
