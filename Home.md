@@ -6,7 +6,7 @@ With a minimum requirement of Unity Editor [5.6.3p4](https://unity3d.com/unity/q
 
 Download the latest version of the MixedRealityToolkit: [2017.1.1](https://github.com/Microsoft/MixedRealityToolkit-Unity/releases)
 
-Installation Guide
+[Installation Guide](Installation-Guide)
 
 Upgrade Guide
 
