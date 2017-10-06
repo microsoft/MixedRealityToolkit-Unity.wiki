@@ -1,6 +1,6 @@
 # Welcome to the MixedRealityToolkit-Unity wiki!
 
-The MixedRealityToolkit currently recommends Unity Editor [2017.1.1p4](https://unity3d.com/unity/qa/patch-releases/2017.1.1p4)
+The MixedRealityToolkit currently recommends Unity Editor [2017.1.2f1](https://unity3d.com/unity/whats-new/unity-2017.1.2)
 
 With a minimum requirement of Unity Editor [5.6.3p4](https://unity3d.com/unity/qa/patch-releases/5.6.3p4)
 
