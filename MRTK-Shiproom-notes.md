@@ -1,21 +1,21 @@
 ## Notes from 1/31/2018:
 
 ### **Uber shader update by Cameron and Josh:**
-•	Mimics Unity’s standard shader but achieves 60 fps on HoloLens
-•	UI look and feel is more like Holographic Shell and Fluent design techniques.
-•	Cameron to help add this to the MRTK Shaders and make it awesome!
-•	Goal is to easily share this shader out using NuGet even to other customers who may not need the full MRTK.
-•	Cameron to add blending modes for more control for designers.
+* Mimics Unity’s standard shader but achieves 60 fps on HoloLens
+* UI look and feel is more like Holographic Shell and Fluent design techniques.
+* Cameron to help add this to the MRTK Shaders and make it awesome!
+* Goal is to easily share this shader out using NuGet even to other customers who may not need the full MRTK.
+* Cameron to add blending modes for more control for designers.
 
-**### OpenXR cross VR design:**
-•	Want to take a more drag and drop approach.
-•	Hide complex details as much possible
-o	Some folks prefer binaries but they cause grief for many developers. They want to see the code and play with it.
-o	Can we use NuGet package based approach for pay for play features?
-o	Unity’s new Scriptable objects are worth using here and investigating.
-o	Dependency injection is not very conducive for rapid prototyping.
-o	We want to support rapid prototyping with MRTK
-•	Look at Unity’s latest Input system which is an open source project. They have implemented OpenXR standard.
+### **OpenXR cross VR design:**
+* Want to take a more drag and drop approach.
+* Hide complex details as much possible
+* Some folks prefer binaries but they cause grief for many developers. They want to see the code and play with it.
+* Can we use NuGet package based approach for pay for play features?
+* Unity’s new Scriptable objects are worth using here and investigating.
+* Dependency injection is not very conducive for rapid prototyping.
+* We want to support rapid prototyping with MRTK
+* Look at Unity’s latest Input system which is an open source project. They have implemented OpenXR standard.
 
 ### **Follow up on DocFx instead of Doxygen.**
 
