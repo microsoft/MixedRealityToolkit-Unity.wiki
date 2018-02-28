@@ -1,3 +1,39 @@
+## Notes from 2/18/2018:
+
+### **OpenXR cross VR design:** Acceptance / improvement of the proposed folder structure
+# Status: Approved
+* Ensure that we can flight new technologies in the MRTK. New architecture looks better for that but wants to make sure we do not paint ourselves into a corner.
+
+### **OpenXR cross VR design:** Editor code (folders or assemblies, plus how will we manage / maintain them)
+# Status: Keep AS-IS (Editor folder in each feature folder)
+Proposal: One editor folder with subfolders per area (mimic core feature structure)
+* Custom assemblies are likely going to be needed sooner than later due to size of MRTK.
+* If a user pulls the asset pack, how do they know what to include or not include.
+* There are two types of editor components: Custom inspectors and editor only feature extensibility.
+
+### **OpenXR cross VR design:** Should we change the root folder structure?
+# Status: Keep AS-IS (Structure as a Unity project)
+* We will continue to provide Assets and ProjectSettings folders.
+
+### LA Hackathon on 3/12-14
+* Kat: There is a hackathon on 3/12-14 in LA. Can we come up with a way to package new toolkit features (bounding box, multiple pointers) for attendee use?
+* We prefer not to distribute an untested release.
+* Can we give the hackathon attendees something that they can use?
+* Jaime: Recommend staying with the released MRTK. As needed, work with teams requiring the new features by directing them to the Dev_Working_Branch code or other toolkits.
+* Neeraj: Consider creating prereleases/betas with new features while we undertake the longer vNext cycle.
+* Prereleases/betas will be provided as Unity packages, not just tags in the dev branch.
+* Kat: Will collect feedback via event surveys. Dave: Ask which version (release vs beta) was used for the project.
+
+### Stephen is working on an Xbox controller plugin
+* Uses Windows.Gaming.Input namespace.
+* There are multiple different namespaces for input (ex: Windows.Gaming.Inout, Windows.UI.Input.Spatial, ...)
+* Need to make sure we are not just working around Unity issues.
+* This is targeting the base MRTK, not the Unity one (it's a plugin)
+
+
+***
+
+
 ## Notes from 1/31/2018:
 
 ### **Uber shader update by Cameron and Josh:**
