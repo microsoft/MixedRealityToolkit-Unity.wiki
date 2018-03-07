@@ -1,3 +1,42 @@
+## Notes from 3/7/2018:
+
+### Release process mechanics
+#### Status: Approved
+* For new unitypackages, create an issue and attach the package. Two members (excluding the package creator) need to download, install and test before it is released.
+We should investigate automating as much of this process as possible, including release notes.. All agreed that getting extra eyes on releases is a good thing.
+
+### Why was Sharing with UNET moved to Examples?
+#### Status: Good with this, provided it gets documented.
+The folder had components with dependencies to example resources. UNET is pretty well documented by Unity, this folder was mostly an example.
+
+### **OpenXR cross VR design:** Branch management
+Consider renaming master to legacy and using this for bug fixes. Dev_Working_Branch will remain parented to master.
+Propose renaming vNext branch to Release and creating a Development branch off of it. Release would become the "new master".
+We all liked the idea of squashing merges from Stabilization, though that would mean we need to delete / recreate once the merge occurs as to avoid history issues due to sharing the branch.
+
+### **OpenXR cross VR design:** Documentation proposal
+#### Status: Approved
+* Simple, how-to documentation
+** Meaning and usage of public fields, including any “magic” values and if the value is required or optional (tooltip and documentation)
+** Usability
+* Detailed API documentation
+** All public properties, methods, events, fields
+** Auto generated from source comments, should include version introduced.
+PRs can be blocked due to lack of documentation
+* Design / authoring documentation
+** Any special considerations for models, shaders, etc.
+* Architecture documentation
+** Document proposed architecture. When approved, start coding. Design changes get reviewed and approved before being accepted.
+* Breaking changes
+** Keep history
+** Document each area's breaking changes in the feature folder, roll up via links in root.
+
+Investigating using GitHub pages for documentation. Potentially use a youtube channel for video content hosting with a static png and link in the doc pages.
+
+### **OpenXR cross VR design:** Timeline
+Today is March 7. By //build, we should have an preview release supporting Windows Mixed Reality and OpenVR. By end of June, Windows Mixed Reality and OpenVR will be v1 with a preview of another SDK.
+
+
 ## Notes from 2/18/2018:
 
 ### **OpenXR cross VR design:** Acceptance / improvement of the proposed folder structure
