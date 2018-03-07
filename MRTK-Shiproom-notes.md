@@ -17,19 +17,19 @@ We all liked the idea of squashing merges from Stabilization, though that would 
 ### **OpenXR cross VR design:** Documentation proposal
 #### Status: Approved
 * Simple, how-to documentation
-** Meaning and usage of public fields, including any “magic” values and if the value is required or optional (tooltip and documentation)
-** Usability
+    * Meaning and usage of public fields, including any “magic” values and if the value is required or optional (tooltip and documentation)
+    * Usability
 * Detailed API documentation
-** All public properties, methods, events, fields
-** Auto generated from source comments, should include version introduced.
+    * All public properties, methods, events, fields
+    * Auto generated from source comments, should include version introduced.
 PRs can be blocked due to lack of documentation
 * Design / authoring documentation
-** Any special considerations for models, shaders, etc.
+    * Any special considerations for models, shaders, etc.
 * Architecture documentation
-** Document proposed architecture. When approved, start coding. Design changes get reviewed and approved before being accepted.
+    * Document proposed architecture. When approved, start coding. Design changes get reviewed and approved before being accepted.
 * Breaking changes
-** Keep history
-** Document each area's breaking changes in the feature folder, roll up via links in root.
+    * Keep history
+    * Document each area's breaking changes in the feature folder's BreakingChanges.md, roll up via links in root.
 
 Investigating using GitHub pages for documentation. Potentially use a youtube channel for video content hosting with a static png and link in the doc pages.
 
