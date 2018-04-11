@@ -1,3 +1,30 @@
+## Notes from 4/4/2018:
+
+### vNext Sprint 1 starts today
+* Ends 4/17
+### Docs publishing update
+* [Dave] Prototyping docs.microsoft.com option. 
+* Likely file copies, link fixups, etc.
+* Staging site next week
+### Top of Mind
+#### vNext SDK folder structure too flat?
+- MixedRealityToolkit < - mostly pure C#
+    Required
+    < Feature > < - optional folders
+- MixedRealityToolkit-SDK < - optional, Monobehaviors, prefabs
+    < Feature > < - optional folders
+### Sprint 1
+#### https://github.com/Microsoft/MixedRealityToolkit-Unity/issues/1903
+* Namespaces
+* DAL: Controller / headset definitions
+* Mixed Reality Manager
+* Unity 2018.x support
+* Port core input system
+* Create core event manager (input system and others to build upon)
+* Documentation guidelines doc
+* Coding Standards updates
+
+
 ## Notes from 3/28/2018:
 
 ### Current state/stability of the Dev branch
