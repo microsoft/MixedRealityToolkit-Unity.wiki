@@ -1,3 +1,35 @@
+## Notes from 4/11/2018:
+
+### Sprint 1 Status
+### MRTK v2017.2.1.4
+* Releasing 4/16-18
+* Based on master branch
+* Pre-release packages (sourced from Patch4_Dev) to be published on GitHub 4/11-12
+### MRTK May 2018 release
+* Bug fixes
+* Remaining UX elements from Dev_Working_Branch back ported to master
+#### Investigating basing on Unity 2017.4.x
+* Concert regarding breaking backwards compat (to 5.6.x)
+* Editor changes can be handled with conditional compile blocks
+* Shader property changes may be what stops us from moving to 2017.4.x for development
+* Unity does a good job updating scripts to new APIs, so building our packages on 2017.2.1p2 is not a huge issue
+### Top of Mind
+#### vNext back compat?
+* Want vNext clients on latest
+* Baseline is 2018.x
+* Need to decide how to handle TECH vs LTS Unity releases and compat.
+### Dave needs to be faster updating the wiki shiproom notes!!
+### Telemetry and metrics
+#### Desire to better understand how the MRTK is being used
+* For vNext, investigate Unity 2018.x's new analytics features
+* !! Update documentation with what is being collected, how to opt in/out.
+* MRTK Build window can provide UI to enable / disable telemetry logging
+* MRTK project config window can set the default telemetry option
+* !! If testing vNext during development, telemetry is opted in (this helps improve the development of the MRTK)
+* !! Releases, including the Alpha, will allow for explicit opt in/out
+* How can we extend / share telemetry data with app devs? ex: api heat maps. Consider logging both to Unity 2018's system and optionally back to MRTK team.
+
+
 ## Notes from 4/4/2018:
 
 ### vNext Sprint 1 starts today
