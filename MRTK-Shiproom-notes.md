@@ -1,3 +1,36 @@
+## Notes from 3/28/2018:
+
+### Current state/stability of the Dev branch
+### Propose taking namespace change in May / June release from master branch
+#### Prepares users for the larger vNext changes
+#### Ease cherry-picking from Dev for key fixes/features in future releases from master
+* [Stephen] could cause confusion with vnext. Old projects are not expected to work.
+* **Agree to keep old namespace.**
+### Propose adopting a Unity style roadmap for master and vNext releases
+#### Track features being worked on and which release (master) / sprint (vNext) the work is targeting
+#### Update each feature with Red / Yellow / Green status (two week cadence to match sprint timing?)
+* Using project pages is awesome.
+* [Stephen] Can we add a page in MS docs that point to ours? (Dave will take on the question with Matt). 
+* Follow the same pattern as MS docs.
+### Officially starting vNext work
+* [Stephen] suggest RS4 min for vNext, target MinViableProd around the OTA. HoloLens specifically.
+* [Jaime] What about immersive devices (RS3)?
+#### Schedule first sprint tasks / features / owners
+* [Kat] Wed's sprints (first starts 4/4 ends 4/17)
+* Self assign tasks based on available time
+* [Jay] Project pages are better for external communication
+#### Track on project pages
+#### New Unity Input System
+* Target for release 2018.2
+##### Does this remove the need for our input manager? Does it simplify what we need to deliver?
+* Setting SDK system up to be able to use a different input system.
+* Do we still need an input manager?Input manager as an abstraction layer
+### Back compat
+* [Stephen] keep back compat in master. vNext removing back compat.
+* [Dave] What about vNext and back compat? Always latest?
+* [Josh] Building system to test packages on various versions of Unity. Will share with us.
+
+
 ## Notes from 3/21/2018:
 
 ### Release agility
