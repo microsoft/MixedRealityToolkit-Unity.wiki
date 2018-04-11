@@ -1,3 +1,29 @@
+## Notes from 3/21/2018:
+
+### Release agility
+#### How to best deliver new features independent of Unity releases
+* Proposed version scheme for vNext: <min Unity>.<mrtk Year>.<mrtk Month>.<mrtk revision> (ex: 2018103.2018.05.2) - SemVer (https://semver.org/)?
+* Release cadence for vNext - two week sprints
+### Branch management
+* Bringing oft requested features to today’s customers.
+### vNext folder structure
+* How will customers easily identify the features they do not need to import?Always have a core package. Could mirror Unity's 2018 package manager. We could also have the full package.
+### Accelerating vNext
+#### Define the minimum viable product
+* Simon: WMR and OpenVR
+* Lars: WMR first.
+* Stephen: Support WMR (immersive and hololens), most of this exists in Dev. Needs input overhaul. Need to move to new structure and layering. Update documentation / style.
+* What would we NOT ship without?Input, Interaction systems. Device layer. "Mixed Reality Manager" (equivalent of SDK manager in VRTK) - want to move away from singleton pattern, eliminate interdependencies. 80% perf increase.
+* Prioritize interaction features.
+#### What needs rewriting vs what should be ported (namespace change, folder structure, etc)
+* Input, Interaction [post MVP WorldAnchors, SpatialMapping]
+* Everything else, largely port / documentation / layering / coding style.
+#### Integrating changes from master during vNext bring up.
+### Coding style guide
+* Feedback from customers that coding style guidelines are not always clear.
+* Adopt a style-cop type tool that can be used pre-PR / maintain consistency?Internal vs SDK layer guidelines?
+
+
 ## Notes from 3/14/2018:
 
 ### Shipping pre-vNext updates from Dev_Working_Branch
