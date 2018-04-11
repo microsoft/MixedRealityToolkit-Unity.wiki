@@ -1,3 +1,22 @@
+## Notes from 3/14/2018:
+
+### Shipping pre-vNext updates from Dev_Working_Branch
+#### Status: Created Patch4_Dev branch to take fixes into master
+* Customers are asking for bounding box, arcing pointer, etc
+* Namespace from Dev would be a breaking change
+* Kurtis: If we do a full release, we should merge dev into master
+#### Cherry-picking from Dev_Working_Branch -> Patch4_Dev
+* Namespace will need to be reverted to HoloToolkit.Unity[.<>]
+* Lars: Pointer changes requiring Input changes to work. If we cherry-pick, we break the ability to change system based on the needs of the feature.
+* Jesse: Can we branch master into "intermediate", merge in Dev and release from there for folks who need new features. Be VERY explicit that this will entail breaking changes.
+* Kurtis: Just want to release what we have in dev for customers!Agreed.
+* Lars: Talk to Simon re: cleanup
+
+### vNext
+* Folder structure: Defer until more members are present
+* Can we accelerate? What needs rewriting?: Defer until more members are present.
+
+
 ## Notes from 3/7/2018:
 
 ### Release process mechanics
