@@ -1,3 +1,29 @@
+## Notes from 4/18/2018:
+
+### Sprint 1
+* Complete!
+* See https://github.com/Microsoft/MixedRealityToolkit-Unity/issues/1903 for details of what was done.
+### Sprint 2
+* Runs from 4/18 through 5/1
+* https://github.com/Microsoft/MixedRealityToolkit-Unity/issues/1977 captures what is planned
+### April 2018 release (2017.2.1.4)
+* Signed off!
+* Seven bugs found / fixed post RC release
+* https://github.com/Microsoft/MixedRealityToolkit-Unity/releases/tag/2017.2.1.4
+### Top of mind
+#### Unity 5.6 support?
+* Starting with the May 2018 release, Unity 5.6 will no longer be formally tested (2017.2.1.2 and .3 had "fails to build" bugs that went unnoticed)
+* Official sign-of testing will be performed on Unity 2017.2 and Unity 2017.4
+* Team remains open to fixing issues that impact users of Unity 5.6.x as they are filed
+#### Runtime asserts
+* Prefer wrapper assert/other debug methods to encapsulate functionality.
+* Should we start also using .net (System.Diagnostics) debug features to enable runtime asserts/etc?
+#### MRTK Instrumentation
+* Investigating adding build-time, developer component usage data
+* Data would help MRTK team better support community
+* Goal would be an extensible framework that developers could leverage
+
+
 ## Notes from 4/11/2018:
 
 ### Sprint 1 Status
