@@ -1,3 +1,30 @@
+## Notes from 4/25/2018:
+
+### Sprint 2 progress
+* Simon will close his build tool PR, Stephen will submit his change instead
+* Dave will file vNext PR for Spatial Mapping Layer
+Consider a prompt and making it customizable.
+### May 2018 release update
+* Theme: UX Controls
+### Top of Mind
+#### Changes going into master branch
+* We currently have three branches with three different namespaces
+HoloToolkit.Unity (master), MixedRealityToolkit (Dev_Working_Branch), Microsoft.MixedReality.Toolkit (vNext)
+#### vNext Alpha branch plan
+* Branch vNext -> release_MRTK
+* Delete vNext
+* Branch release_MRTK -> dev_MRTK
+Feature work to occur in dev_MRTK, stabilization branches (ex: Alpha) will be created as needed
+* Dev_Working_Branch to be locked when release_MRTK is created
+Will effectively become read-only / reference branch
+#### Future branch structure
+* Current / vNext Alpha
+default branch == master
+* vNext v1 release
+default branch == release_MRTK
+master becomes HoloToolkit_SustainedEngineering
+
+
 ## Notes from 4/18/2018:
 
 ### Sprint 1
