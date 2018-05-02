@@ -1,3 +1,48 @@
+## Notes from 5/2/2018:
+
+### Sprint 2 
+* Complete
+* Some tasks moved to Sprint 3
+* Custom assembly issue -- Stephen to update shiproom with tracking id
+### Sprint 3
+* This sprint will not result in MVP / Alpha candidate
+* Focus is on Input Manager and Interactions
+### May 2018 release update
+* Target week of 5/21 for release
+* Discussion about version number
+2017.4.0.0 - Sort of aligned with Unity LTS releases, 1805.0.0.0 - we like this, but the major version is lower than current releases, 201805.0.0.0 - similar to 1805.0.0.0, but feels too verbose
+* We can handle script updates using #if UNITY_2017_4_OR_NEWER.
+* We may need to provide guidance re: shaders and older Unity releases (there were changes in Unity 2017.3)
+### Top of Mind
+#### When do we think we will hit vNext MVP/Alpha?
+* Plan is to create release_MRTK, dev_MRTK (ongoing dev) and Alpha (stabilization) branches on 6/1
+* //build occurs during Sprints 3 & 4, we are willing to slip as needed to release a true MVP
+#### MVP / Alpha needs
+* [Sprint 4] Boundaries
+* [Sprint 4] Spatial Mapping, including Spatial Mapping Manager (to allow future support of other spatial data formats)
+* [Sprint 3] Input Manager
+* [Sprint 3] Interactions (sub-feature of Input Manager)
+* [Done] Headset definitions
+* [Done with caveats] Controller definitions
+Should we make a custom assembly to work around issues we are hitting in Unity? Should be fixed in 2018.2. We can remove our workaround once there is a fix.
+* [Done] Event Manager
+#### MVP / Alpha use cases
+* Be an actor in the scene
+* Teleport / locomotion control
+* Interact with objects (grasp, move, etc)
+* Pointer (indicate intent)
+* Spatial Mapping on HoloLens
+* Boundaries on Immersive devices
+#### vNext philosophy
+Chain components together to create behaviors rather than writing (monolithic) code
+#### Kat suggests a periodic "How to contribute to MRTK" AltSpace session
+* All agree this is a good thing
+* Suggested topics include: Best practices, coding guidelines, calls for help (ex: documentation localization, etc)
+* Planned structure is 30 min presentation of how to get started, 30 min of Q&A
+* Cadence? 6-8 weeks
+* Consider a Mixer / Twitch broadcast
+
+
 ## Notes from 4/25/2018:
 
 ### Sprint 2 progress
