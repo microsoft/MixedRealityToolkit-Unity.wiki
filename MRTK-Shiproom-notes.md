@@ -13,6 +13,11 @@
 2017.4.0.0 - Sort of aligned with Unity LTS releases, 1805.0.0.0 - we like this, but the major version is lower than current releases, 201805.0.0.0 - similar to 1805.0.0.0, but feels too verbose
 * We can handle script updates using #if UNITY_2017_4_OR_NEWER.
 * We may need to provide guidance re: shaders and older Unity releases (there were changes in Unity 2017.3)
+#### Release priorities
+* Bug fixes
+* Documentation updates
+* UX Controls (ex: Dialogs and Progress indicators)
+* SpectatorView (iOS - HoloLens)
 ### Top of Mind
 #### When do we think we will hit vNext MVP/Alpha?
 * Plan is to create release_MRTK, dev_MRTK (ongoing dev) and Alpha (stabilization) branches on 6/1
