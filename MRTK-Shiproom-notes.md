@@ -1,3 +1,7 @@
+## Notes from 5/9/2018:
+No meeting. Members attending //build.
+
+
 ## Notes from 5/2/2018:
 
 ### Sprint 2 
