@@ -1,7 +1,12 @@
-##HoloLens Documentation
+## HoloLens Documentation
 - [Spatial Mapping In Unity](https://developer.microsoft.com/en-us/windows/mixed-reality/spatial_mapping_in_unity)
 - [Spatial Understanding In Unity](https://developer.microsoft.com/en-us/windows/mixed-reality/spatial_mapping_in_unity#holotoolkit.spatialunderstanding)
 - [Spatial Mapping Unity Documentation](https://docs.unity3d.com/Manual/windowsholographic-spatialmapping.html)
 
-##Case studies
+## Case studies
 - [Expanding the spatial mapping capabilities of HoloLens](https://developer.microsoft.com/en-us/windows/mixed-reality/case_study_-_expanding_the_spatial_mapping_capabilities_of_hololens)
+
+## Example scenes
+|[![Spatial Mapping](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/may18_dev/External/ReadMeImages/MRTK_SpatialMapping.jpg)](/Assets/HoloToolkit-Examples/SpatialMapping/Scenes/SpatialMappingExample.unity) [Spatial Mapping](/Assets/HoloToolkit-Examples/SpatialMapping/Scenes/SpatialMappingExample.unity) | [![Spatial Processing](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/may18_dev/External/ReadMeImages/MRTK_SpatialProcessing.jpg)](/Assets/HoloToolkit-Examples/SpatialMapping/Scenes/SpatialProcessing.unity) [Spatial Processing](/Assets/HoloToolkit-Examples/SpatialMapping/Scenes/SpatialProcessing.unity) | [![Spatial Understanding](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/may18_dev/External/ReadMeImages/MRTK_SpatialUnderstanding.jpg)](/Assets/HoloToolkit-Examples/SpatialUnderstanding/Scenes/SpatialUnderstandingExample.unity) [Spatial Understanding](/Assets/HoloToolkit-Examples/SpatialUnderstanding/Scenes/SpatialUnderstandingExample.unity)  | [![Surface Magnetism](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/may18_dev/External/ReadMeImages/MRTK_SurfaceMagnetism.jpg)](/Assets/HoloToolkit-Examples/SpatialMapping/SpatialProcessingSurfaceMagnetism.md) [Surface Magnetism](/Assets/HoloToolkit-Examples/SpatialMapping/SpatialProcessingSurfaceMagnetism.md) | 
+|:--- | :--- | :--- | :--- |
+| Example of visualizing and accessing spatial mapping data. | Example of processing the raw spatial mapping data, finding and creating planes based on spatial mapping meshes. | Examples of the room scanning and accessing identified surfaces such as walls, floors, ceilings and platforms. | Example of making an object smoothly align with physical surfaces using SolverSurfaceMagnetism |
