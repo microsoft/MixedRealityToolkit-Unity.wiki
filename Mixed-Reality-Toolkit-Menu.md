@@ -7,6 +7,7 @@ This option will launch the HoloToolkit Build window to easily build and deploy 
 ## Configure
 The Configure sub menu provides functionality to configure your projects and scenes with standard changes for HoloLens development. These changes were drawn from the [Unity Development Overview](https://developer.microsoft.com/en-us/windows/holographic/unity_development_overview#Configuring_a_Unity_project_for_HoloLens
 ).
+![](https://cdn-images-1.medium.com/max/1600/1*D0J60PdrZh_1EBQ6vT9KdA.png)
 
 * **Apply Mixed Reality Scene Settings** - This option will apply the standard scene adjustments, namely modifications to the main camera's position, clear flags, background color, and near clip plane.
 * **Apply Mixed Reality Project Settings** - This option will apply the standard project adjustments, namely switching to the WSA build platform as a D3D application, setting the quality default to 'Fastest' and enabling Virtual Reality support for the HoloLens.
