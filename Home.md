@@ -16,7 +16,7 @@ Download the latest version of the MixedRealityToolkit: [2017.2.1.3](https://git
 2. **Scenarios:** Enumerate scenarios which HoloToolkit components help you create.
 3. **Design:** Share any design specifics related to HoloToolkit components.
 
-### Useful Building Blocks in Mixed Reality Toolkit
+### Useful building blocks in Mixed Reality Toolkit
 https://medium.com/@dongyoonpark/open-source-building-blocks-for-windows-mixed-reality-experiences-hololens-mixedrealitytoolkit-28a0a16ebb61
 ![](https://cdn-images-1.medium.com/max/2000/1*Z83JYRokg7nis5UoSdqdQQ.png)
 
