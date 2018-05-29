@@ -1,3 +1,30 @@
+## Notes from 5/16/2018:
+### Sprint 3
+* Complete
+### Sprint 4
+* Starts today, runs until 5/30
+### May release
+* Release candidate Friday (5/18)?
+* Version will be 2017.4.0.0
+### Proposal: Remove Unity project structure from repository
+* https://www.rageagainstthepixel.com/expert-import-mrtk/
+* Keeping issue (#2082) open to collect community feedback and input
+### Proposal: Maintain Unity release centric servicing branches
+* Branches would be created when Unity declares LTS version
+* Examples:
+    * HoloToolkit_Unity2017_LTS
+    * MixedRealityToolkit_Unity2018_LTS
+* Will revisit when Unity 2018 reaches LTS
+    * What should we do for .1, .2, etc. if the LTS release includes breaking changes?
+### Top of Mind
+#### Async building and Device Portal
+* May need to back port to HTK 
+* Unity 2018 support in HTK? Will try to support until vNext releases (support not guaranteed)
+#### Double keyboard
+* Investigate API check for newer Windows releases (Fall Creators and April 2018 updates)
+#### Starting to populate June release with issues that will not make May release
+
+
 ## Notes from 5/9/2018:
 No meeting. Members attending //build.
 
