@@ -1,3 +1,10 @@
+## Notes from 5/23/2018:
+### Sprint 4
+### May release
+* First RC this week
+* Can we release Friday 5/25?
+### Schedule for locking Dev_Working_Branch
+
 ## Notes from 5/16/2018:
 ### Sprint 3
 * Complete
