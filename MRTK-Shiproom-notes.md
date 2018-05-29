@@ -147,11 +147,10 @@ master becomes HoloToolkit_SustainedEngineering
 * Staging site next week
 ### Top of Mind
 #### vNext SDK folder structure too flat?
-- MixedRealityToolkit < - mostly pure C#
-    Required
-    < Feature > < - optional folders
+- MixedRealityToolkit < - mostly pure C# Required
+    - < Feature > < - optional folders
 - MixedRealityToolkit-SDK < - optional, Monobehaviors, prefabs
-    < Feature > < - optional folders
+    - < Feature > < - optional folders
 ### Sprint 1
 #### https://github.com/Microsoft/MixedRealityToolkit-Unity/issues/1903
 * Namespaces
