@@ -1,9 +1,31 @@
 ## Notes from 5/23/2018:
 ### Sprint 4
+* Create branches when vNext is running
 ### May release
 * First RC this week
-* Can we release Friday 5/25?
+* Target final release 5/25-29
 ### Schedule for locking Dev_Working_Branch
+#### When to lock? Now
+* Repository admins retain the ability to merge changes
+* No new changes will be approved (outside of those already submitted)
+* Suggest (Dave and Kurtis will do) side by side diff of May release and dev branch to ensure nothing gets lost.
+### Top of Mind
+#### Virtual / Override SDK class methods (For those who wish to extend existing classes)
+* Potential perf issues
+* Consider making copy of source file / rename class and make changes
+* How to support possible precompiled MRTK release?
+#### Future distribution thoughts
+* NuGet - Compiled assemblies and prefabs
+* Unity Asset Store
+    * MRTK (Precompiled and prefabs)
+    * MRTK Code (not compiled)
+    * MRTK_Examples (not compiled)
+* GitHub
+    * MRTK (Precompiled and prefabs)
+    * MRTK_Examples (not compiled)
+    * Source zip/tar-gz files
+    * Cloning repository
+
 
 ## Notes from 5/16/2018:
 ### Sprint 3
