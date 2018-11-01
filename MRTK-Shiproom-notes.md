@@ -2,6 +2,6 @@ This page contains the digital whiteboard notes as well as other files generated
 
 # November 1, 2018
 
-https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/ShiproomFiles/Whiteboard_2018-11-01_125834.png![](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/ShiproomFiles/Whiteboard_2018-11-01_125834.png)
+![Digital Whiteboard Notes 2018-11-01](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/ShiproomFiles/Whiteboard_2018-11-01_125834.png)
 
 
