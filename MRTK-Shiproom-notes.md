@@ -11,3 +11,27 @@ This page contains the digital whiteboard notes as well as other files generated
 # October 17, 2018
 
 ![Digital Whiteboard Notes 2018-10-17](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/ShiproomFiles/Whiteboard_2018-10-17_125850.png)
+
+# September 19, 2018
+
+![Digital Whiteboard Notes 2018-09-19](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/ShiproomFiles/Whiteboard_2018-09-19_130059.png)
+
+# September 12, 2018
+
+![Digital Whiteboard Notes 2018-09-12](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/ShiproomFiles/Whiteboard_2018-09-12_130120.png)
+
+# September 5, 2018
+
+![Digital Whiteboard Notes 2018-09-05](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/ShiproomFiles/Whiteboard_2018-09-05_125941.png)
+
+# August 22, 2018
+
+![Digital Whiteboard Notes 2018-08-22](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/ShiproomFiles/Whiteboard_2018-08-22_125937.png)
+
+July 18, 2018
+
+![Digital Whiteboard Notes 2018-07-18](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/ShiproomFiles/Whiteboard_2018-07-18_125842.png)
+
+July 11, 2018
+
+![Digital Whiteboard Notes 2018-07-11](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/ShiproomFiles/Whiteboard_2018-07-11_125905.png)
