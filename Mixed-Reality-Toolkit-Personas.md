@@ -1,6 +1,6 @@
 # Mixed Reality Toolkit Personas
 
-This page defines the set of personas that are used by the Mixed Reality Toolkit team to make decisions on features. They are used to scope discussions by target audience. 
+This page defines the set of personas that are used by the Mixed Reality Toolkit are used to scope discussions by target audience and to help in the decision making process. 
 
 ## Developers
 
