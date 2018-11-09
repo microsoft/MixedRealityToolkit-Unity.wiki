@@ -8,7 +8,7 @@ The Mixed Reality Toolkit is being designed with cross-platform support as a req
 
 ## Modular Architecture
 
-The Mixed Reality Toolkit is being designed to allow developers to opt-in to features as opposed to requiring all features to be in their project. At any point in the development of an application, features can bee added as desired.
+The Mixed Reality Toolkit is being designed to allow developers to opt-in to features as opposed to requiring all features to be in their project. At any point in the development of an application, features can be added or removed as desired.
 
 ## Compositional vs Monolithic Design Pattern
 
