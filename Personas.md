@@ -14,13 +14,13 @@ Description coming soon
 
 Description coming soon
 
-### Presentation Developers
+### Experience Developers
 
-Description coming soon
+Experience developers are generally employed to build applications. They have experience with the tools and languages and write a significant amount of code for their experiences. These developers will likely use the default MRTK system implementations and customize the presentation layer (controls, visuals, behaviors) extensively in their applications.
 
 ### Expert
 
-Description coming soon
+Expert developers are well versed in the tools and languages needed to build well performing, high quality experiences. They likely also have extensive Mixed Reality platform experience, though that is not a criteria of this persona.
 
 
 ## Projects
@@ -29,13 +29,13 @@ Project personas define the starting point for experience development. Over time
 
 ### Green Field
 
-Description coming soon
+Green field projects are new projects that do not have pre-existing code. They are begun by importing and configuring the Mixed Reality Toolkit. As these projects evolve, customization of the MRTK components may occur.
 
-### Existing Projects
+### Pre-Existing
 
-Description coming soon
+Pre-existing projects have one or more scenes of code and assets. They may have been started as flat (2D) applications or using other toolkits (ex: HoloToolkit). These projects will leverage the Mixed Reality Toolkit to enable one or more scenarios and may require some integration work (ex: implementation of one or more interfaces to enable communication with MRTK components).
 
 ### Hand Tuned
 
-Description coming soon
+Hand tuned projects are heavily customized. They may or may not have begun as a Green Field or Pre-existing project. These projects have been extensively tuned and optimized for one or more platforms and may have specific requirements for their development and maintenance.
 
