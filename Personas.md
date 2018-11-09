@@ -12,7 +12,7 @@ Description coming soon
 
 ### Hobbyist
 
-Description coming soon
+Hobbyists have a wide variety of skill levels. They may be a novice developer with string design skills, an experienced developer who is prototyping a project or have no coding background and are creating their first project. They are often interested in seeing results quickly (at a hackathon, for example). Generally use the Mixed Reality Toolkit components without modification and add experience specific assets.
 
 ### Experience Developers
 
