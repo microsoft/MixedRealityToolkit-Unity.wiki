@@ -8,11 +8,11 @@ Developer personas are intended to represent _categories_ of developers rather t
 
 ### Creator
 
-Description coming soon
+Creators are more interested in the final product than in the tools used to achieve it. They possess a strong design sense and the experience of the end user is always their first priority. They may have moderate-to-strong scripting skills, and they're willing to customize a tool when it impedes their design goals, but they don't enjoy tinkering for its own sake. Anything they release is always highly polished.
 
 ### Hobbyist
 
-Hobbyists have a wide variety of skill levels. They may be a novice developer with string design skills, an experienced developer who is prototyping a project or have no coding background and are creating their first project. They are often interested in seeing results quickly (at a hackathon, for example). Generally use the Mixed Reality Toolkit components without modification and add experience specific assets.
+Hobbyists have a wide variety of skill levels. They may be a novice developer with strong design skills, an experienced developer who is prototyping a project or have no coding background and are creating their first project. They are often interested in seeing results quickly (at a hackathon, for example). Generally use the Mixed Reality Toolkit components without modification and add experience specific assets.
 
 ### Experience Developers
 
