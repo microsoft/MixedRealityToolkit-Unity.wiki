@@ -22,6 +22,11 @@ Experience developers are generally employed to build applications. They have ex
 
 Expert developers are well versed in the tools and languages needed to build well performing, high quality experiences. They likely also have extensive Mixed Reality platform experience, though that is not a criteria of this persona.
 
+### Game Developers
+Description coming soon.
+
+### Enterprise / Line of Business Developers
+Description coming soon.
 
 ## Projects
 
