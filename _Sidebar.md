@@ -7,7 +7,6 @@
 * [[Issue Tracking]]
 * [[Release Process]]
 * [[Running the Endgame]]
-* [[Related Projects]]
 
 **Contributing**
 * [[How to Contribute]]
