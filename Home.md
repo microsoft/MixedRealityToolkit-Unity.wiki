@@ -3,9 +3,10 @@
 Here you will find useful information to help you get started with your MRTK Unity Project. 
 
 Some quick links (To be filled):
+* MRTK Overview 
 * Prepare your PC for MR Development 
-* Get started using MRTK 
-* What's Available in MRTK 
+* Get started with MRTK 
+* Features in MRTK 
 * Samples and Tutorials 
 * MR Design Guidance 
 * Learn more about Windows Mixed Reality 
