@@ -1,5 +1,17 @@
 # Welcome to the MixedRealityToolkit-Unity wiki!
 
+Here you will find useful information to help you get started with your MRTK Unity Project. 
+
+Some quick links (To be filled):
+* Prepare your PC for MR Development 
+* Get started using MRTK 
+* What's Available in MRTK 
+* Samples and Tutorials 
+* MR Design Guidance 
+* Learn more about Windows Mixed Reality 
+* Leverage the power of Cloud 
+
+
 The MixedRealityToolkit currently recommends Unity Editor [2017.4 LTS](https://unity3d.com/unity/qa/lts-releases?_ga=2.232366554.476940761.1527617720-289721018.1521153098)
 
 With a minimum requirement of Unity Editor [5.6.3p4](https://unity3d.com/unity/qa/patch-releases/5.6.3p4)
