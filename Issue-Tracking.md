@@ -1,6 +1,6 @@
 ### **Triage Tags**
-* Commited - this is commited by Microsoft 
-* Accepted - community change we accept
+* **Commited** - this is commited by Microsoft 
+* **Accepted** - community change we accept
 
 ### **Issues/Feedback in the current Development Branch – Get to Done items**
 
