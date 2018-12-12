@@ -27,7 +27,7 @@ Before each milestone, we will prioritize features to implement and bugs to fix 
 ## Inside an Iteration
 
 ## Triage
-**Issues/Feedback in the current Development Branch – Get to Done items**
+### **Issues/Feedback in the current Development Branch – Get to Done items**
 * **2018 Adoption Blocking** – this is the set of issues that would block adoption of the 2018 release 
 * * Graham and Yoyo will work to gather feedback from internal ISV, and community forums 
 * * Triage DRI – Yoyo 
@@ -41,7 +41,7 @@ Before each milestone, we will prioritize features to implement and bugs to fix 
 * * Dev DRI – Chris 
 
 
-**Feedback on the current release – Servicing/maintenance items **
+### **Feedback on the current release – Servicing/maintenance items**
 * **Bug** – This represent a bug in our release code
 * * Must include repro steps 
 * * Triage DRI – Yoyo 
