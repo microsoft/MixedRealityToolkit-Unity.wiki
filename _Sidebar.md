@@ -9,9 +9,9 @@
 * [[Input in MRTK]]
 * [[Spatial Understanding]]
 
-**Samples and Tutorials
+**Samples and Tutorials**
 
-**Designing for MR 
+**Designing for MR**
 
 **Project Management**
 * [[Roadmap]]
