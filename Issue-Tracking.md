@@ -1,3 +1,7 @@
+### **Triage Tags**
+* Commited - this is commited by Microsoft 
+* Accepted - community change we accept
+
 ### **Issues/Feedback in the current Development Branch – Get to Done items**
 
 **2018 Adoption Blocking** – this is the set of issues that would block adoption of the 2018 release
@@ -9,10 +13,11 @@
 
 * tracks of all documentations needed for 2018 
 
-**2018 Feature Change** – Think of these as DCR  
+**2018 Feature Change** – Think of these as DCR (Design Change Request) 
 
 * If you are proposing a change to a feature or add new feature to 2018.
-* Please provide justification and review with the group in shiproom
+* We will review these in shiproom weekly, please come to shiproom with justification (Reason, Customer impact) 
+* Once approved by shiproom, owner responsible for coding. 
 
 **2018 Bug** - Bug in the 2018 release 
 
