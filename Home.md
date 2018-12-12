@@ -1,7 +1,8 @@
 # Welcome to the MixedRealityToolkit-Unity wiki!
 
-Some useful links 
-MRTK Slack Channel 
+## Some useful links 
+
+### MRTK Slack Channel 
 You can always find helpful admins and community members there to answer any questions you may have! 
 
 
