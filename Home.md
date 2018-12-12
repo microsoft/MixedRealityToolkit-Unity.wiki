@@ -1,6 +1,10 @@
 # Welcome to the MixedRealityToolkit-Unity wiki!
 
-Here you will find useful information to help you get started with your MRTK Unity Project. 
+Some useful links 
+MRTK Slack Channel 
+You can always find helpful admins and community members there to answer any questions you may have! 
+
+
 
 Some quick links (To be filled):
 * Prepare your PC for MR Development 
