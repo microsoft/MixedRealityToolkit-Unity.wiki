@@ -21,8 +21,11 @@
 
 ### **Feedback on the current release – Servicing/maintenance items**
 **Bug** – This represent a bug in our release code
+
 **Suggestions** – This is a request to change the current design 
+
 **Feature Request** – This is a request to add a feature 
+
 
 
 
