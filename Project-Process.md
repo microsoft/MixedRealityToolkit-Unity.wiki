@@ -27,6 +27,33 @@ Before each milestone, we will prioritize features to implement and bugs to fix 
 ## Inside an Iteration
 
 ## Triage
+**Issues/Feedback in the current Development Branch – Get to Done items **
+* **2018 Adoption Blocking** – this is the set of issues that would block adoption of the 2018 release 
+* * Graham and Yoyo will work to gather feedback from internal ISV, and community forums 
+* * Triage DRI – Yoyo 
+* * Dev DRI – David/Kurtis 
+* **2018 Documentation** – this tracks the set of documentations needs for the 2018 release
+* * Graham and Yoyo will work to gather feedback from internal ISV, and community forums 
+* * Triage DRI – Graham/Yoyo
+* * Dev DRI – David/Kurtis
+* **2018 Feature Change** – Think of these as DCR  
+* * Triage DRI – Yoyo/Chris
+* * Dev DRI – Chris 
+
+
+**Feedback on the current release – Servicing/maintenance items **
+* Bug – This represent a bug in our release code
+* * Must include repro steps 
+* * Triage DRI – Yoyo 
+* * Dev DRI – David/Kurtis 
+* Suggestions – This is a request to change the current design 
+* * Must include reasons and impact 
+* * Triage DRI – Yoyo
+* * Dev DRI - Chris
+* Feature Request – This is a request to add a feature 
+* * Triage DRI – Yoyo
+* * Dev DRI – Chris 
+* * We can categorize the feature request into buckets. This is also where our researcher Nick Gorlovski would be able to help.  
 
 ## Weekly
 
