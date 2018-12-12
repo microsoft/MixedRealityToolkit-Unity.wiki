@@ -3,18 +3,15 @@
 ## Some useful links 
 
 ### MRTK Slack Channel 
+Join us on [Slack](https://holodevelopers.slack.com/)!
+
 You can always find helpful admins and community members there to answer any questions you may have! 
 
-
-
-Some quick links (To be filled):
-* Prepare your PC for MR Development 
-* Get started with MRTK 
-* HoloToolKit 2017 vs Mixed Reality Toolkit 2018 
-* Samples and Tutorials 
-* MR Design Guidance 
-* Learn more about Windows Mixed Reality 
-* Leverage the power of Cloud 
+### Some quick links:
+* [[Prepare your PC for MR Development]]
+* [[Get started with MRTK]] 
+* [Learn more about Windows Mixed Reality](https://developer.microsoft.com/en-us/windows/mixed-reality)
+* [[Leverage the power of Cloud]]
 
 
 The MixedRealityToolkit currently recommends Unity Editor [2017.4 LTS](https://unity3d.com/unity/qa/lts-releases?_ga=2.232366554.476940761.1527617720-289721018.1521153098)
