@@ -1,11 +1,8 @@
 [[Home]]
 
-**What is MRTK**
-* [[Overview]]
-* [[MRTK 2017]]
-* [[MRTK 2018]]
-
 **Developing with MRTK**
+* [[Overview]]
+* [[Which MRTK Release should I use]]
 
 **Project Management**
 * [[Roadmap]]
