@@ -1,7 +1,7 @@
 ### **Issues/Feedback in the current Development Branch – Get to Done items**
 * **2018 Adoption Blocking** – this is the set of issues that would block adoption of the 2018 release 
-* * Top Priority
-* * Must fix before shipping 
+** Top Priority
+** Must fix before shipping 
 * **2018 Documentation** – this tracks the set of documentations needs for the 2018 release
 * * tracks of all documentations needed for 2018 
 * **2018 Feature Change** – Think of these as DCR  
