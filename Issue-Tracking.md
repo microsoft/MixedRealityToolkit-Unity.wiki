@@ -28,4 +28,5 @@
 
 
 
-
+Keep the feature area tags. 
+Keep the platform tags. 
