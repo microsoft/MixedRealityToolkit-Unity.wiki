@@ -1,18 +1,18 @@
 The information in these tables relate to the following product versions.
 
 |----------|-----------|
-| HoloToolkit 2017 | 2017.4.3.0 |
-| Mixed Reality Toolkit 2018 | 2018.9.0 (Beta) |
+| **HoloToolkit 2017** | 2017.4.3.0 |
+| **Mixed Reality Toolkit 2018** | 2018.9.0 (Beta) |
 
 ## Requirements
 |                           | HTK 2017 | MRTK 2018 |
 |---------------------------|----------|-----------|
-| Supported Platform(s)     | 1, 2  | 1, 2, 3 |
-| Unity Version Requirement | 2017.4.* | 2018.2.19f1 |
-| Visual Studio Version     | 2017 | 2017 |
-| Windows 10 SDK Version    | 17134 | 17134 |
+| **Supported Platform(s)**     | 1, 2  | 1, 2, 3 |
+| **Unity Version Requirement** | 2017.4.* | 2018.2.19f1 |
+| **Visual Studio Version**     | 2017 | 2017 |
+| **Windows 10 SDK Version**    | 17134 | 17134 |
 
-Platforms:
+**Platforms:**
 1. Microsoft*  HoloLens
 2. Microsoft Immersive headsets (IHMD)
 3. OpenVR platforms (HTC Vive / Oculus Rift)
@@ -21,35 +21,36 @@ Platforms:
 ## Supported Features
 |                           | HTK 2017 | MRTK 2018 |
 |---------------------------|----------|-----------|
-| Input                     | Control based | Action Based |
-| Controller Support        |          |           |
-| Hand Interaction          | Position | Position  |
+| **Input**                     | Control based | Action Based |
+| **Controller Support**        |          |           |
+| **Hand Interaction**          | Position | Position  |
 |                           | Gesture  | Gesture   |
-| Voice Interaction         | Keywords | Keywords  |
+| **Voice Interaction**         | Keywords | Keywords  |
 |                           | Dictation | Dictation |
-| UX Controls               |          |           |
-| Solver System             |          |           |
-| Spatial Understanding     | Meshes   | Meshes    |
+| **UX Controls**               |          |           |
+| **Solver System**             |          |           |
+| **Spatial Understanding**     | Meshes   | Meshes    |
 |                           | Plane Finding |           |
 |                           | Spatial Understanding |           |
-| Audio                     | Spatial Sound | Spatial Sound |
+| **Audio**                     | Spatial Sound | Spatial Sound |
 |                           | LoFi Filter | LoFi Filter 
 |                           | Occlusion | Occlusion |
 |                           | Mic Stream Selection |           |
-| Playspace Boundaries      | Floor Plane | Floor Plane |
+| **Boundaries**                | Floor Plane | Floor Plane |
 |                           | Boundary Height | Boundary Height |
 |                           | Tracked Area | Tracked Area |
 |                           |          | Play Area |
 |                           |          | Boundary Walls |
 |                           |          | Boundary Ceiling (at configuref height) |
-| Diagnostics               | Frame Rate | Frame Rate |
+| **Diagnostics**               | Frame Rate | Frame Rate |
 |                           | GPU      | Processor |
 |                           |          | Memory |
-| Shaders                   | MRTK Standard | MRTK Standard |
+| **Utilities**                 |          |          |
+| **Shaders**                   | MRTK Standard | MRTK Standard |
 |                           | Wireframe | Wireframe |
 |                           | Occlusion | Uses Unity Shader for Occlusion |
-| Build Tools               |          |           |
-| Experimental Features     | SpectatorView |           |
+| **Build Tools**               |          |           |
+| **Experimental Features**     | SpectatorView |          |
 |                           | QR Code Tracking |           |
 
 
