@@ -8,6 +8,11 @@ Draft porting document [here](https://teams.microsoft.com/_#/docx/viewer/teams/h
 | Visual Studio Version     |          |           |
 | Windows 10 SDK Version    |          |           |
 
+Platforms:
+1. Microsoft*  HoloLens
+2. Microsoft Immersive headsets (IHMD)
+3. OpenVR platforms (HTC Vive / Oculus Rift)
+
 
 ## Supported Features
 |                           | HTK 2017 | MRTK 2018 |
@@ -23,11 +28,5 @@ Draft porting document [here](https://teams.microsoft.com/_#/docx/viewer/teams/h
 | Diagnostic Features       |          |           |
 | Shaders                   |          |           |
 | Build Tools               |          |           |
-
-
-Platforms:
-1. Microsoft*  HoloLens
-2. Microsoft Immersive headsets (IHMD)
-3. OpenVR platforms (HTC Vive / Oculus Rift)
 
 
