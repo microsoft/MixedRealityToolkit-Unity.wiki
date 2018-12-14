@@ -1,10 +1,9 @@
-What is MRTK-Unity
-Mixed Reality Toolkit makes it easy to create cross-platform MR apps in Unity, by providing foundational components, common interactions and essential UI controls.
+|    Feature    |    Mixed Reality Toolkit                                                                                                                                        |    HoloToolkit                                                                                                                                                                                                                                                                         |   |   |
+|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|---|
+|    Camera     |    MainCamera parented under MixedRealityPlayspace via Mixed Reality   Toolkit > Configure.      Camera settings configured in Mixed Reality Camera Profile.    |    Delete MainCamera, add   MixedRealityCameraParent/MixedRealityCamera/HoloLensCamera prefab to scene.       - or -       Use Mixed Reality Toolkit > Configure > Apply Mixed Reality   Scene Settings menu item.      Camera settings configuration performed on prefab instance.    |   |   |
+|               |                                                                                                                                                                 |                                                                                                                                                                                                                                                                                        |   |   |
+|               |                                                                                                                                                                 |                                                                                                                                                                                                                                                                                        |   |   |
 
-HoloToolkit 2017 is our 2017 release of MRTK. This is the stable version of MRTK now. 
-Mixed Reality Toolkit 2018 is current version we are actively working on and plan to release in 2018. Beta version is available today! 
-
-Comparison table
 
 |                           | HTK 2017 | MRTK 2018 |
 |---------------------------|----------|-----------|
