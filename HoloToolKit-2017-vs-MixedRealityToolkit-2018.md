@@ -18,6 +18,7 @@ Draft porting document [here](https://teams.microsoft.com/_#/docx/viewer/teams/h
 | UX Controls               |          |           |
 | Solver System             |          |           |
 | Spatial Understanding     |          |           |
+| Audio                     |          |           |
 | Playspace Boundaries      |          |           |
 | Diagnostic Features       |          |           |
 | Shaders                   |          |           |
