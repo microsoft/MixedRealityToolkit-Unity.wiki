@@ -1,4 +1,4 @@
-The information in these tables relate to the following product versions.
+The information on this page reflects the following product versions.
 
 | Product  | Version   |
 |----------|-----------|
