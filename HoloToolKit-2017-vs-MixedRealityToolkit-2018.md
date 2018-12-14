@@ -6,9 +6,10 @@ Draft porting document [here](https://teams.microsoft.com/_#/docx/viewer/teams/h
 | Supported Platform(s)     | 1, 2  | 1, 2, 3 |
 | Unity Version Requirement | 2017.4.* | 2018.2.19f1 |
 | Visual Studio Version     |          |           |
+| Windows 10 SDK Version    |          |           |
 
 
-## Features
+## Supported Features
 |                           | HTK 2017 | MRTK 2018 |
 |---------------------------|----------|-----------|
 | Controller Support        |          |           |
@@ -17,7 +18,10 @@ Draft porting document [here](https://teams.microsoft.com/_#/docx/viewer/teams/h
 | UX Controls               |          |           |
 | Solver System             |          |           |
 | Spatial Understanding     |          |           |
+| Playspace Boundaries      |          |           |
+| Diagnostic Features       |          |           |
 | Shaders                   |          |           |
+| Build Tools               |          |           |
 
 
 Platforms:
