@@ -1,6 +1,6 @@
 The information in these tables relate to the following product versions.
 
-|          |           |
+| Product  | Version   |
 |----------|-----------|
 | **HoloToolkit 2017** | 2017.4.3.0 |
 | **Mixed Reality Toolkit 2018** | 2018.9.0 (Beta) |
