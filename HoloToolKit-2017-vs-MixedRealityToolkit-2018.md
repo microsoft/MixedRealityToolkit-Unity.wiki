@@ -42,7 +42,7 @@ The information on this page is based upon the following product versions.
 |                           | Tracked Area | Tracked Area |
 |                           |          | Play Area |
 |                           |          | Boundary Walls |
-|                           |          | Boundary Ceiling (at configuref height) |
+|                           |          | Boundary Ceiling (at configured height) |
 | **Diagnostics**               | Frame Rate | Frame Rate |
 |                           | GPU      | Processor |
 |                           |          | Memory |
