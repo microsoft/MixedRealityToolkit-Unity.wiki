@@ -3,7 +3,9 @@ Draft porting document [here](https://teams.microsoft.com/_#/docx/viewer/teams/h
 
 |                           | HTK 2017 | MRTK 2018 |
 |---------------------------|----------|-----------|
-| Supported Platform        |          |           |
+| Supported Platform(s)     | Microsoft HoloLens | Microsoft HoloLens |
+| | Windows Mixed Reality | Windows Mixed Reality |
+| | | OpenVR |
 | Unity Version Requirement |          |           |
 | Visual Studio Version     |          |           |
 | Controller Support        |          |           |
