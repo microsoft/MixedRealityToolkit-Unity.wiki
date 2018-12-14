@@ -1,4 +1,4 @@
-The information on this page reflects the following product versions.
+The information on this page is based upon the following product versions.
 
 | Product  | Version   |
 |----------|-----------|
