@@ -6,7 +6,7 @@ Reviewing large pull requests (PRs) can be a daunting and time-consuming process
 
 Consistency in code style helps make the code easy to understand and feel like a unified project. Please strive to follow the coding standards to speed the review and acceptance process.
 
-The Mixed Reality Toolkit strives to adhere to the standards based upon the C# coding conventions.
+The Mixed Reality Toolkit strives to adhere to the standards based upon Microsoft's C# coding conventions.
 
 
 ## Use the ObsoleteAttribute to Indicate API Changes
