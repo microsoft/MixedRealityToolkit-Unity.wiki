@@ -28,6 +28,7 @@
 * [[Feedback Channels]]
 * [[Code Organization]]
 * [[Coding Guidelines]]
+* [[Coding Standards]]
 * [[Smoke Test]]
 * [[Contributor License Agreement]]
 
