@@ -1,6 +1,6 @@
 ## File an Issue / Feature Request
 
-One of the most valuable ways to contribute to the Mixed Reality Toolkit is to use it and file issues and/or feature requests! This feedback is invaluable in making this a product that developers can use to create delightful Mixed Reality experiences across AR/VR/XR devices.
+Some of the most valuable pieces of feedback on the Mixed Reality Toolkit is to use it and file issues and/or feature requests! This feedback is invaluable in making this a product that developers can use to create delightful Mixed Reality experiences across AR/VR/XR devices.
 
 Please see [[Submitting Bugs and Suggestions]] for more details on the information requested when filing issues and feature requests.
 
