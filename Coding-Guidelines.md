@@ -13,3 +13,7 @@ Where it is not possible (ex: functionality moved to an alternative class, pleas
 ```
 
 As principle, we should always have breaking change document before adding any breaking change. 
+
+## Component vs Monolithic Interfaces
+
+When designing a new feature, it is preferable to provide small, task focused interfaces that can be composited in a concrete implementation. This componentization enables a developer to include only the desired functionality without the requirement of writing stub code for unsupported methods.
