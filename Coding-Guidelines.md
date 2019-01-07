@@ -2,6 +2,13 @@
 
 Reviewing large pull requests (PRs) can be a daunting and time-consuming process, especially if the scope is large. With that in mind, please keep PRs as small and as focused (on a single issue) as possible. This will allow reviewers to better understand the change and speed up the approval process.
 
+## Coding Standards
+
+Consistency in code style helps make the code easy to understand and feel like a unified project. Please strive to follow the coding standards to speed the review and acceptance process.
+
+The Mixed Reality Toolkit strives to adhere to the [standards based upon the C# coding conventions.]([[Coding Standards]]).
+
+
 ## Use the ObsoleteAttribute to Indicate API Changes
 
 When making an API change, it is important to inform developers using the ObsoleteAttribute. Code that is so marked, should continue to function until such a time as the obsolete functionality is removed. 
