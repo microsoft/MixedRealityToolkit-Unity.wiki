@@ -42,7 +42,7 @@ Throughout the history of the Mixed Reality Toolkit project, a number of miscell
 
 - [Obsolete/Dev_Working_Branch](https://github.com/Microsoft/MixedRealityToolkit-Unity/tree/obsolete/Dev_Working_Branch) - This branch is obsolete and is persisted as a reference. 
 
-NOTE: It may be removed without notice at a future time.
+NOTE: This branch may be removed without notice at a future time.
 
 - [wikiFiles](https://github.com/Microsoft/MixedRealityToolkit-Unity/tree/wikiFiles) - This branch is the storage location for files presented in the Wiki section of this repository.
 
