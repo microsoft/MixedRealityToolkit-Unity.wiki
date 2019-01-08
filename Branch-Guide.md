@@ -34,7 +34,7 @@ The [htk_development](https://github.com/Microsoft/MixedRealityToolkit-Unity/tre
 
 Feature branches are used to incubate large features prior to them being merged into the development branch. Each feature branch is to be named using the **feature/name** format, where **name** describes the feature. For example, feature/audioManager would be the location in which the audio manager feature is incubated.
 
-All changes that are merged into this branch undergo a thorough code review process and require at least one approval from the a project maintainer. Once the feature is complete, a second review is performed prior to merging into the development branch.
+All changes that are merged into this branch undergo a code review process and require at least one approval from a project maintainer. Once the feature is complete, a second review is performed prior to merging into the development branch. This second review requires two approvals.
 
 ## Miscellaneous Branches
 
