@@ -1,5 +1,9 @@
 This page contains the digital whiteboard notes as well as other files generated or shown in the Mixed Reality Toolkit shiproom meetings. They are presented here for transparency of what is discussed and how decisions are made.
 
+# January 9, 2019
+
+![Digital Whiteboard Notes 2019-01-09](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/ShiproomFiles/Whiteboard_2019-01-09_120024.png)
+
 # November 8, 2018
 
 ![Digital Whiteboard Notes 2018-11-08](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/ShiproomFiles/Whiteboard_2018-11-08_130153.png)
