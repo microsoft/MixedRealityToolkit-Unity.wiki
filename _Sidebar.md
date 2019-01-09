@@ -2,13 +2,16 @@
 
 **Developing with MRTK**
 * [[Overview]]
-* [[Which MRTK Release should I use]]
-* [[HoloToolKit 2017 vs MixedRealityToolkit 2018]]
 * [[Prepare your PC for MR Development]]
 * [[Get started with MRTK]]
 * [[Cross Platform with MRTK]]
 * [[Input in MRTK]]
 * [[Spatial Understanding]]
+
+MRTK 2018 Migration Documents 
+* [[Which MRTK Release should I use]]
+* [[HoloToolKit 2017 vs MixedRealityToolkit 2018]]
+* [[Moving your Project from HoloToolKit 2017 to MixedRealityToolKit 2018]]
 
 **Samples and Tutorials**
 
