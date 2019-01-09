@@ -8,7 +8,7 @@
 * [[Input in MRTK]]
 * [[Spatial Understanding]]
 
-**MRTK 2018 Migration Documents**
+**MRTK 2018 Migration**
 * [[Which MRTK Release should I use]]
 * [[HoloToolKit 2017 vs MixedRealityToolkit 2018]]
 * [[Moving your Project from HoloToolKit 2017 to MixedRealityToolKit 2018]]
