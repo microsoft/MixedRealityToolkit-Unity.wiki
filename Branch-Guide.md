@@ -22,7 +22,7 @@ The HoloToolkit product utilizes release and development branches to provide cus
 
 ### Release Branch
 
-The [master](https://github.com/Microsoft/MixedRealityToolkit-Unity/tree/master) contains the source code that matches the latest HoloToolkit product release (ex: 2017.4.3.0). 
+The [htk_release](https://github.com/Microsoft/MixedRealityToolkit-Unity/tree/htk_release) contains the source code that matches the latest HoloToolkit product release (ex: 2017.4.3.0). 
 
 Please note that, in the future, this branch will be replaced by a branch called htk_release.
 
