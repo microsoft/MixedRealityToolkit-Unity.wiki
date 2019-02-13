@@ -12,7 +12,7 @@ There are three categories of MRTK packages:
 
 The Mixed Reality Toolkit Foundation is the set of packages that enable your application to leverage common functionality across Mixed Reality Platforms. These packages are released and supported by Microsoft from source code in the [mrtk_release](https://github.com/Microsoft/MixedRealityToolkit-Unity/tree/mrtk_release) branch on GitHub.
 
-![MRTK Foundation Packages](Documentation/images/mrtk-foundation.jpg)
+![MRTK Foundation Packages](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/mrtk-foundation.jpg)
 
 *Mixed Reality Toolkit Foundation packages*
 
@@ -132,7 +132,7 @@ MRTK Extension packages are a collection of packages written by Microsoft and th
 
 Extension packages may provide new features and new platform support. Over time, extensions may, with the assistance and approval of the authors, be migrated into the MRTK Foundation at which time they will be released and supported by Microsoft.
 
-![MRTK Extension Package](Documentation/images/mrtk-extensions.jpg)
+![MRTK Extension Package](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/mrtk-extensions.jpg)
 
 *Mixed Reality Toolkit Extension packages*
 
@@ -140,7 +140,7 @@ Extension packages may provide new features and new platform support. Over time,
 
 Experimental packages provide the ability to flight prototype features, pre-releases and exciting new ideas. The goal of most experimental packages is to try something new and to gauge customer interest. Many, though not all, experimental packages will be re-released as extensions once the prototyping and testing phase completes.
 
-![MRTK Experimental Packages](Documentation/images/mrtk-experimental.jpg)
+![MRTK Experimental Packages](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/mrtk-experimental.jpg)
 
 *Mixed Reality Toolkit Experimental packages*
 
