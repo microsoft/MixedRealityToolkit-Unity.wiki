@@ -22,7 +22,7 @@
 * [[Submitting Bugs and Suggestions]]
 * [[Feedback Channels]]
 
-**Documentaation**
+**Documentation**
 
 **MRTK 2018 Migration**
 * [[Which MRTK Release should I use]]
