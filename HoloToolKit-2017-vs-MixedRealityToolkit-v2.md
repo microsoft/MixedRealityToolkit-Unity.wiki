@@ -9,7 +9,7 @@ The information on this page is based upon the following product versions.
 |                           | HTK 2017 | MRTK 2018 |
 |---------------------------|----------|-----------|
 | **Supported Platform(s)**     | 1, 2  | 1, 2, 3 |
-| **Unity Version Requirement** | 2017.4.* | 2018.2.19f1 |
+| **Unity Version Requirement** | 2017.4.* | 2018.3.4f1 |
 | **Visual Studio Version**     | 2017 | 2017 |
 | **Windows 10 SDK Version**    | 17134 | 17134 |
 
@@ -20,7 +20,7 @@ The information on this page is based upon the following product versions.
 
 
 ## Supported Features
-|                           | HTK 2017 | MRTK 2018 |
+|                           | HTK 2017 | MRTK v2 |
 |---------------------------|----------|-----------|
 | **Input**                     | Control based | Action Based |
 | **Controller Support**        |          |           |
