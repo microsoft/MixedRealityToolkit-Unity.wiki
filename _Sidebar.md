@@ -32,7 +32,7 @@
     * Teleport System
 * [[MRTK Packages]]
 
-**MRTK 2018 Migration**
+**MRTK v2Migration**
 * [[Which MRTK Release should I use]]
-* [[HoloToolKit 2017 vs MixedRealityToolkit 2018]]
-* [[Moving your Project from HoloToolKit 2017 to MixedRealityToolKit 2018]]
+* [[HoloToolKit 2017 vs MixedRealityToolkit v2]]
+* [[Moving your Project from HoloToolKit 2017 to MixedRealityToolKit v2]]
