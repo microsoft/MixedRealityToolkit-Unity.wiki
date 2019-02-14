@@ -23,6 +23,12 @@
 * [[Feedback Channels]]
 
 **Documentation**
+* Services
+    * Boundary
+    * Diagnostic
+    * Input
+    * Spatial Awareness
+    * Teleport
 * [[MRTK Packages]]
 
 **MRTK 2018 Migration**
