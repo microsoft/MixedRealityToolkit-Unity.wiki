@@ -24,11 +24,11 @@
 
 **Documentation**
 * Services
-    * Boundary
-    * Diagnostic
-    * Input
-    * Spatial Awareness
-    * Teleport
+    * Boundary System
+    * Diagnostic System
+    * Input System
+    * Spatial Awareness System
+    * Teleport System
 * [[MRTK Packages]]
 
 **MRTK 2018 Migration**
