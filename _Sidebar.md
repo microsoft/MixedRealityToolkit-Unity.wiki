@@ -23,6 +23,7 @@
 * [[Feedback Channels]]
 
 **Documentation**
+* Getting Started
 * Services
     * Boundary System
     * Diagnostic System
