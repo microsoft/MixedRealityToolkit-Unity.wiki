@@ -147,4 +147,6 @@ For boundaries to be detected and visualized, the following requirements must be
 ## See Also
 
 * [Experience Scales](https://docs.microsoft.com/en-us/windows/mixed-reality/coordinate-systems#mixed-reality-experience-scales)
+* Implementing a Custom Boundary System
+
 
