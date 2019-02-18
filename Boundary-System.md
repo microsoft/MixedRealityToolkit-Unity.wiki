@@ -18,7 +18,7 @@ The Mixed Reality Toolkit Boundary System can be configured to create several co
 * [Play Area](#play-area)
 * [Tracked Area](#tracked-area)
 * [Boundary Walls](#boundary-walls)
-* [Boundary Ceiling(#boundary-ceiling)
+* [Boundary Ceiling](#boundary-ceiling)
 
 ### Floor
 
