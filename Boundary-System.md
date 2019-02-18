@@ -50,6 +50,12 @@ In order for the boundary system to successfully initialize, your application ne
 
 *Setting the Experience Scale*
 
+If the selected experience scale does not support boundaries a message will be displayed in the boundary settings section of the profile.
+
+![Boundary Unavailable Message](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/boundariesUnavailableAlert.jpg)
+
+*Boundary Unavailable Message*
+
 ### Setting Up the Boundary System
 
 ![Boundary System Settings](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/boundarySystemSettings.jpg)
