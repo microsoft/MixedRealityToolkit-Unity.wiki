@@ -50,7 +50,14 @@ For boundaries to be detected and visualized, the following requirements must be
 
 *The Boundary Visualization Profile*
 
-<< >>
+The Boundary Visualization Profile provides options for configuring:
+
+* [General Settings](#general-settings)
+* [Floor Settings](#floor-settngs)
+* [Playspace Settings](#playspace-settings)
+* [Tracked Area Settings](#tracked-area-settings)
+* [Boundary Wall Settings](#boundary-wall-settings)
+* [Boundary Ceiling Settings](#boundary-ceiling-settings)
 
 ### General Settings
 
