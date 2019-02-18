@@ -40,7 +40,7 @@ The Mixed Reality Toolkit provides application developers the ability to select 
 
 #### Specifying the Boundary Visualization Profile
 
-Boundary visualizations are configured via the [Boundary Visualization Profile](#boundary-visualization-profile). Your application can opt to use the Mixed Reality Toolkit provided defaults (DefaultMixedRealityToolkitBoundaryVisualizationProfile.asset) or create a custom profile via the Assets > Create > Mixed Reality Toolkit > Mixed Reality Toolkit Boundary Visualization Profile menu item.
+Boundary visualizations are configured via the [Boundary Visualization Profile](#the-boundary-visualization-profile). Your application can opt to use the Mixed Reality Toolkit provided defaults (DefaultMixedRealityToolkitBoundaryVisualizationProfile.asset) or create a custom profile via the Assets > Create > Mixed Reality Toolkit > Mixed Reality Toolkit Boundary Visualization Profile menu item.
 
 ## The Boundary Visualization Profile
 
