@@ -183,6 +183,6 @@ The layer on which the boundary walls should be set. The default value is the Ig
 
 * Mixed Reality Toolkit Configuration Profile
 * Implementing a Custom Boundary System
-* [Experience Scales](https://docs.microsoft.com/en-us/windows/mixed-reality/coordinate-systems#mixed-reality-experience-scales) (external link)
+* [Experience Scales](https://docs.microsoft.com/en-us/windows/mixed-reality/coordinate-systems#mixed-reality-experience-scales) (docs.microsoft.com)
 
 
