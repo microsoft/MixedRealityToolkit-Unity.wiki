@@ -30,7 +30,9 @@
     * Input System
     * [[Spatial Awareness System]]
     * Teleport System
-* [[MRTK Packages]]
+* Configuring the MRTK
+    * Profiles
+    * [[MRTK Packages]]
 
 **MRTK v2Migration**
 * [[Which MRTK Release should I use]]
