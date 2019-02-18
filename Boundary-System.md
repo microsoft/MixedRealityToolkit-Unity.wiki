@@ -30,7 +30,7 @@ In order for the boundary system to successfully initialize, your application ne
 
 For room scale applications, enabling the Boundary System will automatically request the configured boundary from the platform and create and render visuals to help the user feel comfortable and oriented within their space.
 
-#### Selecting the Boundary System Type
+#### Boundary System Type
 
 The Mixed Reality Toolkit provides application developers the ability to select the default Boundary System implementation (Microsoft.MixedReality.Toolkit.Services.BoundarySystem.MixedRealityBoundarySystem), a version from an installed extension or a custom implementation written by the developer.
 
@@ -38,7 +38,7 @@ The Mixed Reality Toolkit provides application developers the ability to select 
 
 *Boundary System Type Selection*
 
-#### Specifying the Boundary Visualization Profile
+#### Boundary Visualization Profile
 
 Boundary visualizations are configured via the [Boundary Visualization Profile](#the-boundary-visualization-profile). Your application can opt to use the Mixed Reality Toolkit provided defaults (DefaultMixedRealityToolkitBoundaryVisualizationProfile.asset) or create a custom profile via the Assets > Create > Mixed Reality Toolkit > Mixed Reality Toolkit Boundary Visualization Profile menu item.
 
