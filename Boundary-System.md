@@ -185,7 +185,7 @@ The layer on which the boundary walls should be set. The default value is the Ig
 
 ### Boundary Ceiling Settings
 
-![Boundary Visualization Boundary Ceiling Settings](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/boundarySystemCeilingSettings.jpg)
+![Boundary Visualization Boundary Ceiling Settings](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/boundarySystemBoundaryCeilingSettings.jpg)
 
 *Boundary Visualization Boundary Ceiling Settings*
 
