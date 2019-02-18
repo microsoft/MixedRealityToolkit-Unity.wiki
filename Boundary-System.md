@@ -54,7 +54,7 @@ The Boundary Visualization Profile provides options for configuring:
 
 * [General Settings](#general-settings)
 * [Floor Settings](#floor-settngs)
-* [Playspace Settings](#playspace-settings)
+* [Play Area Settings](#play-area-settings)
 * [Tracked Area Settings](#tracked-area-settings)
 * [Boundary Wall Settings](#boundary-wall-settings)
 * [Boundary Ceiling Settings](#boundary-ceiling-settings)
