@@ -6,7 +6,7 @@ The information on this page is based upon the following product versions.
 | **Mixed Reality Toolkit v2** | 2018.9.0 (Beta) |
 
 ## Requirements
-|                           | HTK 2017 | MRTK 2018 |
+|                           | HTK 2017 | MRTK v2 |
 |---------------------------|----------|-----------|
 | **Supported Platform(s)**     | 1, 2  | 1, 2, 3 |
 | **Unity Version Requirement** | 2017.4.* | 2018.3.4f1 |
@@ -20,7 +20,7 @@ The information on this page is based upon the following product versions.
 
 
 ## Supported Features
-|                           | HTK 2017 | MRTK v2 |
+|                           | HTK 2017 | MRTK v2 Foundation |
 |---------------------------|----------|-----------|
 | **Input**                     | Control based | Action Based |
 | **Controller Support**        |          |           |
