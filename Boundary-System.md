@@ -12,17 +12,13 @@ For boundaries to be detected and visualized, the following requirements must be
 
 ## Configuring the Boundary System
 
-<< >>
-
 ### Setting the Experience Scale
 
-<< >>
+In order for the boundary system to successfully initialize, your application needs to indicate that it is designed for a room scale experience. The Target Scale value is set in the Mixed Reality Toolkit Configuration Profile's Experience Settings.
 
 ![Setting the Experience Scale](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/experienceScale.jpg)
 
 *Setting the Experience Scale*
-
-<< >>
 
 ### Setting Up the Boundary System
 
@@ -30,21 +26,23 @@ For boundaries to be detected and visualized, the following requirements must be
 
 *Boundary System Settings*
 
-<< >>
+#### Enable Boundary System
+
+For room scale applications, enabling the Boundary System will automatically request the configured boundary from the platform and create and render visuals to help the user feel comfortable and oriented within their space.
 
 #### Selecting the Boundary System Type
 
-<< >>
+The Mixed Reality Toolkit provides application developers the ability to select the default Boundary System implementation (Microsoft.MixedReality.Toolkit.Services.BoundarySystem.MixedRealityBoundarySystem), a version from an installed extension or a custom implementation written by the developer.
 
 ![Boundary System Type Selection](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/boundarySystemTypeSelection.jpg)
 
 *Boundary System Type Selection*
 
-<< >>
+#### Specifying the Boundary Visualization Profile
+
+Boundary visualizations are configured via the [Boundary Visualization Profile](#boundary-visualization-profile). Your application can opt to use the Mixed Reality Toolkit provided defaults (DefaultMixedRealityToolkitBoundaryVisualizationProfile.asset) or create a custom profile via the Assets > Create > Mixed Reality Toolkit > Mixed Reality Toolkit Boundary Visualization Profile menu item.
 
 ## The Boundary Visualization Profile
-
-<< >>
 
 ![Boundary Visualization Profile](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/boundaryVisualizationProfile.jpg)
 
@@ -153,7 +151,8 @@ The Boundary Visualization Profile provides options for configuring:
 
 ## See Also
 
-* [Experience Scales](https://docs.microsoft.com/en-us/windows/mixed-reality/coordinate-systems#mixed-reality-experience-scales)
+* Mixed Reality Toolkit Configuration Profile
 * Implementing a Custom Boundary System
+* [Experience Scales](https://docs.microsoft.com/en-us/windows/mixed-reality/coordinate-systems#mixed-reality-experience-scales) (external link)
 
 
