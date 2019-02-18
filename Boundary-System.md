@@ -1,4 +1,4 @@
-#The Mixed Reality Toolkit Boundary System
+# The Mixed Reality Toolkit Boundary System
 
 The Mixed Reality Toolkit's Boundary System provides a visual indication of the user's virtual reality playspace within your applications. Boundary visualizations can help users stay comfortable and oriented in their experiences by providing visual indications of the real-world space.
 
