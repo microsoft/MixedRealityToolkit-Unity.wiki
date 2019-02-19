@@ -25,6 +25,7 @@ coming soon...
 ## Building
 Spectator View contains a [PlatformSwitcherEditor](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Scripts/Editor/PlatformSwitcherEditor.cs) Unity editor component that can assist in switching between platforms. Toggling platforms with said component should apply any needed build configuration settings as well as any platform specific capabilities.
 
+
 ### HoloLens
 After using the Platform Switcher to specify the HoloLens platform, Spectator View shouldn't require any additional customization when compared to other HoloLens projects. To generate a visual studio solution with Unity use File -> Build Settings -> Build. Then open the generated solution in visual studio, compile and deploy.
 
@@ -40,10 +41,21 @@ After selecting the Android platform with the platform switcher component, open 
 # Architecture
 Spectator View logic lives in the MixedRealityToolkit.Extensions directory. Extensions are components that may be maintained by Microsoft or non-Microsoft MRTK community members. As an extension, usage of Spectator View should not require dependencies on the rest of the MRTK code base, but it should continue to remain compatible with MRTK projects.
 
-### Key Components
+## Key Components
+
+### [IMatchMakingService](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Scripts/Interfaces/IMatchMakingService.cs), [IPlayerService](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Scripts/Interfaces/IPlayerService.cs) and [INetworkingService](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Scripts/Interfaces/INetworkingService.cs)
 coming soon...
 
-### Scenario Overview
+### [ISpatialCoordinateService](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Scripts/Interfaces/ISpatialCoordinateService.cs)
+coming soon...
+
+### [IMarkerDetector](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Scripts/Interfaces/IMarkerDetector.cs) and [IMarkerVisual](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Scripts/Interfaces/IMarkerVisual.cs)
+coming soon...
+
+### [IRecordingService](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Scripts/Interfaces/IRecordingService.cs) and [IRecordingServiceVisual](https://github.com/Microsoft/MixedRealityToolkit-Unity/tree/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Scripts/Interfaces)
+coming soon...
+
+## Scenario Overview
 coming soon...
 
 
