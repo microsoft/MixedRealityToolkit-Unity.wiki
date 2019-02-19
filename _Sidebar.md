@@ -23,9 +23,11 @@
 * [[Getting Started With MRTK v2]]
 * Services
     * [[Boundary System]]
+        * Implementing a Custom Boundary System
     * [[Diagnostic System]]
     * Input System
     * [[Spatial Awareness System]]
+        * Implementing a Custom Spatial Awareness System
     * Teleport System
 * Configuring the MRTK
     * Profiles
