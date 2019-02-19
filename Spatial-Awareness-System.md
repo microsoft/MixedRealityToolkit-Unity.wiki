@@ -53,3 +53,4 @@ All spatial observer profiles are to inherit from the IMixedRealitySpatialAwaren
 * Implementing a Custom Spatial Awareness System
 * Implementing a Spatial Awareness Observer
 * Spatial Awareness Example
+* [Spatial Mapping](https://docs.microsoft.com/en-us/windows/mixed-reality/spatial-mapping) (docs.microsoft.com)
