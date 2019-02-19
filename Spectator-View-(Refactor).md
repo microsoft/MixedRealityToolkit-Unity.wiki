@@ -16,12 +16,24 @@ To view the current state of the Spectator View Refactor, see the following feat
 
 # Usage
 
+### Example Unity Scene
+Spectator View currently has one [example scene](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Examples/ExampleScene.unity). It may be worth compiling and running said scene before attempting to setup your own Spectator View experience.
+
+### Setup
+coming soon...
+
+### Building
 coming soon...
 
 # Architecture
+Spectator View logic lives in the MixedRealityToolkit.Extensions directory. Extensions are components that may be maintained by Microsoft or non-Microsoft MRTK community members. As an extension, usage of Spectator View should not require dependencies on the rest of the MRTK code base, but it should continue to remain compatible with MRTK projects.
 
+### Key Components
 coming soon...
 
-# Debugging
+### Scenario Overview
+coming soon...
 
+
+# Debugging
 coming soon...
