@@ -16,21 +16,26 @@ To view the current state of the Spectator View Refactor, see the following feat
 
 # Usage
 
-### Example Unity Scene
+## Example Unity Scene
 Spectator View currently has one [example scene](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Examples/ExampleScene.unity). It may be worth compiling and running said scene before attempting to setup your own Spectator View experience.
 
-### Setup
+## Setup
 coming soon...
 
-### Building
+## Building
 Spectator View contains a [PlatformSwitcherEditor](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Scripts/Editor/PlatformSwitcherEditor.cs) Unity editor component that can assist in switching between platforms. Toggling platforms with said component should apply any needed build configuration settings as well as any platform specific capabilities.
 
-#### HoloLens
+### HoloLens
+After using the Platform Switcher to specify the HoloLens platform, Spectator View shouldn't require any additional customization when compared to other HoloLens projects. To generate a visual studio solution with Unity use File -> Build Settings -> Build. Then open the generated solution in visual studio, compile and deploy.
 
-#### iOS
-coming soon...
+### iOS
+details coming soon...
+>Note: Building an iOS Spectator View experience will require a Mac and XCode.
 
-#### Android
+### Android
+Unlike iOS, an Android Spectator View experience can be compiled and deployed entirely from a PC. However, for Spectator View's android recording component to work, you will need to export the project from Unity and compile/deploy the experience with Android Studio. Unity did not have an obvious choice for Android screen capture when beginning the Android Spectator View experience. A custom activity, [ScreenRecorderActivity.java](https://github.com/Microsoft/MixedRealityToolkit-Unity/tree/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Plugins/Android), was created to bridge this feature gap.
+
+After selecting the Android platform with the platform switcher component, open Unity's build settings. Select in the android build menu to 'Export Project'. Then press the 'Export' button. This will generate an android solution that can be opened, compiled and deployed in Android Studio. However, when building in Android Studio, make sure that your AndroidManifest.xml declares ScreenRecorderActivity as the primary activity compared to the default UnityPlayerActivity. Also ensure that android.permission.RECORD_AUDIO and android.permission.WRITE_EXTERNAL_STORAGE have been added to your AndroidManifest.xml
 
 # Architecture
 Spectator View logic lives in the MixedRealityToolkit.Extensions directory. Extensions are components that may be maintained by Microsoft or non-Microsoft MRTK community members. As an extension, usage of Spectator View should not require dependencies on the rest of the MRTK code base, but it should continue to remain compatible with MRTK projects.
