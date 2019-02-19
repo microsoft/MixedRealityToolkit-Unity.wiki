@@ -1,5 +1,5 @@
 ## Microsoft Teams
-The [Mixed Reality Toolkit Teams Conversation](https://teams.microsoft.com/l/team/19%3a05c560cf641e4f9d89c729f1dd9a933a%40thread.skype/conversations?groupId=b5944b39-8572-4ce8-a53f-7ba86d4a9561&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47) is one of the main forums for directly contacting both maintainers and contributors to the MRTK. Discussions around architecture, upcoming features and other general announcements can be found here.
+The [Mixed Reality Toolkit Microsoft Teams Conversation](https://teams.microsoft.com/l/team/19%3a05c560cf641e4f9d89c729f1dd9a933a%40thread.skype/conversations?groupId=b5944b39-8572-4ce8-a53f-7ba86d4a9561&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47) is one of the main forums for directly contacting both maintainers and contributors to the MRTK. Discussions around architecture, upcoming features and other general announcements can be found here.
 
 ## GitHub Issue
 Some of the most valuable pieces of feedback on the Mixed Reality Toolkit is to use it and file issues and/or feature requests! This feedback is invaluable in making this a product that developers can use to create delightful Mixed Reality experiences across AR/VR/XR devices.
