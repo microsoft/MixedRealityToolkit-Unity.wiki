@@ -10,7 +10,6 @@
 
 **Development**
 * [[How to Contribute]]
-    * [[Submitting Bugs and Suggestions]]
     * [[Feedback Channels]]
 * [[Code Organization]]
 * [[Coding Guidelines]]
