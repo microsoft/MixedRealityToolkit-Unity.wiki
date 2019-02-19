@@ -24,7 +24,36 @@ If your change is more than a simple fix, please don't just create a big pull re
 Instead, start by [opening an issue](https://github.com/Microsoft/HoloToolkit-Unity/issues) describing the problem you want to solve and how you plan to approach the problem. 
 This will let us have a brief discussion about the problem and, hopefully, identify some potential pitfalls before too much time is spent.
 
-Note:  If you wish to work on something that already exists on our backlog, you can use that work item as your proposal.  
+>Note:  If you wish to work on something that already exists on our backlog, you can use that work item as your proposal.  
+
+### Opening a Bug
+
+When submitting a bug, please be sure to include the following information:
+
+- Clear and concise description of the issue
+- In what release of the Mixed Reality Toolkit was the issue found?
+- The version of Unity
+ - The version of Visual Studio
+- The operating system and version installed on your device
+- The minimum steps to reproduce
+- Any other relevant information
+    - Stack traces
+    - Screen shots
+    - Etc.
+
+### Opening a Suggestion
+
+When creating a suggestion, please ensure the following information is provided:
+
+- Clear and concise description of the proposed feature
+- The customer scenario enabled by the proposed feature
+- Unity version requirements, as appropriate
+- Operating system and version requirements, as appropriate
+- Device requirements, as appropriate
+- Required dependencies, as appropriate
+- Any other relevant information
+    - Screen shots
+    - Etc.
 
 # Identifying the development branch
 
@@ -39,7 +68,7 @@ To identify the appropriate development branch:
 
 Any pull request made directly to master will be retargeted to a development branches by a project maintainer.
 
-NOTE: A project maintainer may retarget your PR to a different development branch based on the release priorities.
+Note: A project maintainer may retarget your PR to a different development branch based on the release priorities.
 
 # Implementation
 
