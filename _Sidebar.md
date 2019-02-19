@@ -29,6 +29,8 @@
     * [[Spatial Awareness System]]
         * Implementing a Custom Spatial Awareness System
     * Teleport System
+* Extensions
+    * [[Spectator View (Refactor)]]
 * Configuring the MRTK
     * Profiles
         * Mixed Reality Toolkit Profile
