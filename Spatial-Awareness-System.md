@@ -50,4 +50,6 @@ All spatial observer profiles are to inherit from the IMixedRealitySpatialAwaren
 * Mixed Reality Toolkit Profile
 * Additional Service Providers Profile
 * [[Spatial Awareness Mesh Observer Profile]]
-
+* Implementing a Custom Spatial Awareness System
+* Implementing a Spatial Awareness Observer
+* Spatial Awareness Example
