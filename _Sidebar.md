@@ -32,6 +32,7 @@
     * Teleport System
 * Configuring the MRTK
     * Profiles
+        * [[Boundary Visualization Profile]]
     * [[MRTK Packages]]
 
 **MRTK v2Migration**
