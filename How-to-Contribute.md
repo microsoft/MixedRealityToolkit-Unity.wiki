@@ -4,7 +4,8 @@ MRTK welcomes contributions from the community.
 If you have any questions, please reach out:
 1. [Mixed Reality Toolkit Microsoft Teams Conversation](https://teams.microsoft.com/l/team/19%3a05c560cf641e4f9d89c729f1dd9a933a%40thread.skype/conversations?groupId=b5944b39-8572-4ce8-a53f-7ba86d4a9561&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47)
 2. [HoloLens forums](https://forums.hololens.com/)
-3. [HoloDevelopers Slack Channel](https://holodevelopers.slack.com/)
+3. [MRTK Tags on Stack Overflow](https://stackoverflow.com/questions/tagged/mrtk)
+4. [HoloDevelopers Slack Channel](https://holodevelopers.slack.com/)
 >You can easily be granted access to the Slack community via the [automatic invitation sender](https://holodevelopersslack.azurewebsites.net/).
 
 # Process
