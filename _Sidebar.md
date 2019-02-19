@@ -32,7 +32,9 @@
     * Teleport System
 * Configuring the MRTK
     * Profiles
+        * Mixed Reality Toolkit Profile
         * [[Boundary Visualization Profile]]
+        * [[Spatial Awareness Mesh Observer Profile]]
     * [[MRTK Packages]]
 
 **MRTK v2Migration**
