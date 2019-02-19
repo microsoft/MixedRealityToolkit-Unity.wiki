@@ -83,6 +83,7 @@ Boundary visualizations are configured via the [[Boundary Visualization Profile]
 * Mixed Reality Toolkit Profile
 * [[Boundary Visualization Profile]]
 * Implementing a Custom Boundary System
+* Boundary Example
 * [Experience Scales](https://docs.microsoft.com/en-us/windows/mixed-reality/coordinate-systems#mixed-reality-experience-scales) (docs.microsoft.com)
 
 
