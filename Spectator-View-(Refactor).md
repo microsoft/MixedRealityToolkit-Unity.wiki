@@ -42,7 +42,7 @@ After selecting the Android platform with the platform switcher component, open 
 Spectator View logic lives in the MixedRealityToolkit.Extensions directory. Extensions are components that may be maintained by Microsoft or non-Microsoft MRTK community members. As an extension, usage of Spectator View should not require dependencies on the rest of the MRTK code base, but it should continue to remain compatible with MRTK projects.
 
 ## Key Components
-Many of the key components defined in Spectator View are applicable to other shared experiences. A high level overview of component interface definitions and their intended logic are outlined below.
+Many of the key components defined in Spectator View are applicable to other shared experiences. A high level overview of component [interface definitions](https://github.com/Microsoft/MixedRealityToolkit-Unity/tree/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Scripts/Interfaces) and their intended functionality are outlined below.
 
 ### [IMatchMakingService](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Scripts/Interfaces/IMatchMakingService.cs), [IPlayerService](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Scripts/Interfaces/IPlayerService.cs) and [INetworkingService](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Scripts/Interfaces/INetworkingService.cs)
 **IMatchMakingService** - A match making service is responsible for connecting a single device to a shared app experience.
