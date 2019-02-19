@@ -43,7 +43,7 @@ Spatial observers are generally platform specific and are generally provided as 
 
 All spatial observer profiles are to inherit from the IMixedRealitySpatialAwarenessObserver interface. This interface specified the general settings to be implemented by all observers. 
 
-When registering a spatial observer, it is important to specify the appropriate type of profile, in this example, a [[Spatial Awareness Mesh Observer Profile]]. Failing to do so may limit the functionality of the observer and your application.
+> When registering a spatial observer, it is important to specify the appropriate type of profile, in this example, a [[Spatial Awareness Mesh Observer Profile]]. Failing to do so may limit the functionality of the observer and your application.
 
 ## See Also
 
