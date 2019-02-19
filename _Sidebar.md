@@ -33,6 +33,7 @@
     * Profiles
         * Mixed Reality Toolkit Profile
         * [[Boundary Visualization Profile]]
+        * Diagnostic System Profile
         * [[Spatial Awareness Mesh Observer Profile]]
     * [[MRTK Packages]]
 
