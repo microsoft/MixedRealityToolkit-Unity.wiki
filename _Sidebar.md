@@ -10,6 +10,8 @@
 
 **Development**
 * [[How to Contribute]]
+    * [[Submitting Bugs and Suggestions]]
+    * [[Feedback Channels]]
 * [[Code Organization]]
 * [[Coding Guidelines]]
 * [[Coding Standards]]
@@ -17,10 +19,6 @@
 * [[Branch Guide]]
 * [[Smoke Test]]
 * [[Contributor License Agreement]]
-
-**Feedback**
-* [[Submitting Bugs and Suggestions]]
-* [[Feedback Channels]]
 
 **Documentation**
 * [[Getting Started With MRTK v2]]
