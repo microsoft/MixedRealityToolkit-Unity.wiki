@@ -1,1 +1,27 @@
+# Refactor
+Spectator View is currently undergoing a major refactor to consolidate the [Spectator View (Preview)](https://github.com/Microsoft/MixedRealityToolkit-Unity/tree/htk_development/Assets/HoloToolkit-Preview/SpectatorView) and [Spectator View Pro](https://github.com/Microsoft/MixedRealityCompanionKit/tree/master/SpectatorView) code bases.
+
+### Motivations
+1) We want both the Spectator View (Preview), mobile experience, and Spectator View Pro, DSLR experience, to be based on the same code base. This should provide a more consistent developer story for shared experiences based on secondary view points and hopefully prove easier to maintain long term.
+2) UNet, which has acted as Spectator View (Preview)'s networking component, has been [deprecated](https://blogs.unity3d.com/2018/08/02/evolving-multiplayer-games-beyond-unet/). So, we are building a new networking experience that is decoupled from the bulk of the spectator view logic. The intention is that any external developer can quickly customize or write their own networking stack as needed.
+3) We want clearer abstractions for different components related to the Spectator View shared experience (Match making, sending data over a network, setting up a shared spatial coordinate system, etc.).
+3) We want to support multiple spectator view experiences on the same network.
+4) We want to enable the Spectator View experience on Android devices.
+
+### Branches
+To view the current state of the Spectator View Refactor, see the following feature branches:
+
+1. Unity Logic - [Microsoft/MixedRealityToolkit-Unity:feature/spectatorView](https://github.com/Microsoft/MixedRealityToolkit-Unity/tree/feature/spectatorView)
+2. Native Plugins - [Microsoft/MixedRealityToolkit:feature/spectatorView](https://github.com/Microsoft/MixedRealityToolkit/tree/feature/spectatorView)
+
+# Usage
+
+coming soon...
+
+# Architecture
+
+coming soon...
+
+# Debugging
+
 coming soon...
