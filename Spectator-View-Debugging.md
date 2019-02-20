@@ -13,6 +13,7 @@ On a spectator device (secondary device), debug visuals will be shown at the fol
 1. At the shared scene origin
 2. At the User HoloLens's Unity camera location
 
+### Interpreting Debug Visuals
 Observing the shared scene origin on both the HoloLens and spectator device can provide a quick understanding of how well aligned scenes are across devices. Because devices only calibrate their location with one another during marker detection, there can be some drift. 
 
 Using the HoloLens to view where markers have been detected when initially calibrating can also provide insights into any marker detection regressions.
