@@ -44,6 +44,8 @@ Specifies the color to be used when clearning the display.
 
 Specifies the graphical quality to use when rendering. Please see the Unity documentation for more information on [graphics quality](https://docs.unity3d.com/Manual/class-QualitySettings.html).
 
+> Note: The graphics quality setting can have a significant impact on application appearance an performance. Please be sure to measure and tune as appropriate for the application's target hardware configuration(s).
+
 ## Transparent Display Setings
 
 ![Transparent Display Settings](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/cameraProfileTransparentSettings.jpg)
@@ -69,6 +71,8 @@ Specifies the color to be used when clearning the display.
 ### Quality Setting
 
 Specifies the graphical quality to use when rendering. Please see the Unity documentation for more information on [graphics quality](https://docs.unity3d.com/Manual/class-QualitySettings.html).
+
+> Note: The graphics quality setting can have a significant impact on application appearance an performance. Please be sure to measure and tune as appropriate for the application's target hardware configuration(s).
 
 ## See Also
 
