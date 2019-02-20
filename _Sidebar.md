@@ -31,8 +31,8 @@
     * Teleport System
 * Extensions
     * [[Spectator View (Refactor)]]
-        * [[Spectator View Setup]]
         * [[Spectator View Architecture]]
+        * [[Spectator View Setup]]
         * [[Spectator View Debugging]]
 * Configuring the MRTK
     * Profiles
