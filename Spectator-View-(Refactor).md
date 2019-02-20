@@ -1,3 +1,6 @@
+# Spectator View
+[Spectator View](https://github.com/Microsoft/MixedRealityToolkit-Unity/tree/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView) is a MixedRealityToolkit.Extensions component that enables viewing HoloLens experiences from additional view points on additional devices. It also provides functionality for recording and streaming demo videos.
+
 # Refactor
 Spectator View is currently undergoing a major refactor to consolidate the [Spectator View (Preview)](https://github.com/Microsoft/MixedRealityToolkit-Unity/tree/htk_development/Assets/HoloToolkit-Preview/SpectatorView) and [Spectator View Pro](https://github.com/Microsoft/MixedRealityCompanionKit/tree/master/SpectatorView) code bases.
 
