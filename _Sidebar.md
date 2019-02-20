@@ -37,6 +37,7 @@
 * Configuring the MRTK
     * Profiles
         * Mixed Reality Toolkit Profile
+        * [[Camera Profile]]
         * [[Boundary Visualization Profile]]
         * [[Diagnostic System Profile]]
         * [[Spatial Awareness Mesh Observer Profile]]
