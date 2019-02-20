@@ -16,3 +16,9 @@ To view the current state of the Spectator View Refactor, see the following feat
 
 1. Unity Logic - [Microsoft/MixedRealityToolkit-Unity:feature/spectatorView](https://github.com/Microsoft/MixedRealityToolkit-Unity/tree/feature/spectatorView)
 2. Native Plugins - [Microsoft/MixedRealityToolkit:feature/spectatorView](https://github.com/Microsoft/MixedRealityToolkit/tree/feature/spectatorView)
+
+# Platform Support
+* iOS - In Progress
+* Android - In Progress
+* Second HoloLens - Coming soon...
+* DSLR Cameras - Coming soon...
