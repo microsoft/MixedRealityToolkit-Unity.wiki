@@ -31,6 +31,9 @@
     * Teleport System
 * Extensions
     * [[Spectator View (Refactor)]]
+        * [[Usage]]
+        * [[Architecture]]
+        * [[Debugging]]
 * Configuring the MRTK
     * Profiles
         * Mixed Reality Toolkit Profile
