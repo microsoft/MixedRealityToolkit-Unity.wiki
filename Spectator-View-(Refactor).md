@@ -24,10 +24,12 @@ coming soon...
 
 ## Building
 Spectator View contains a [PlatformSwitcherEditor](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Scripts/Editor/PlatformSwitcherEditor.cs) Unity editor component that can assist in switching between platforms. Toggling platforms with said component should apply any needed build configuration settings as well as any platform specific capabilities.
+
 ![Spectator View Platform Switcher](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/spectatorViewPlatformSwitcher.png)
 
 ### HoloLens
 After using the Platform Switcher to specify the HoloLens platform, Spectator View shouldn't require any additional customization when compared to other HoloLens projects. To generate a visual studio solution with Unity use File -> Build Settings -> Build. Then open the generated solution in visual studio, compile and deploy.
+
 ![Spectator View HoloLens Build Settings](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/spectatorViewHoloLensBuildSettings.png)
 
 ### iOS
@@ -36,9 +38,11 @@ details coming soon...
 
 ### Android
 Unlike iOS, an Android Spectator View experience can be compiled and deployed entirely from a PC. However, for Spectator View's android recording component to work, you will need to export the project from Unity and compile/deploy the experience with Android Studio. Unity did not have an obvious choice for Android screen capture when beginning the Android Spectator View experience. A custom activity, [ScreenRecorderActivity.java](https://github.com/Microsoft/MixedRealityToolkit-Unity/tree/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Plugins/Android), was created to bridge this feature gap.
+
 ![Spectator View Android Build Settings](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/spectatorViewAndroidBuildSettings.png)
 
 After selecting the Android platform with the platform switcher component, open Unity's build settings. Select in the android build menu to 'Export Project'. Then press the 'Export' button. This will generate an android solution that can be opened, compiled and deployed in Android Studio. However, when building in Android Studio, make sure that your AndroidManifest.xml declares ScreenRecorderActivity as the primary activity compared to the default UnityPlayerActivity. Also ensure that android.permission.RECORD_AUDIO and android.permission.WRITE_EXTERNAL_STORAGE have been added to your AndroidManifest.xml
+
 ![Spectator View Android Studio Manifest](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/spectatorViewAndroidStudioManifest.png)
 
 # Architecture
