@@ -82,6 +82,13 @@ Note: A project maintainer may retarget your PR to a different development branc
 7. Ensure you update the [README](https://github.com/Microsoft/HoloToolkit-Unity/blob/master/README.md) with additional documentation as needed.
 8. Also, update the [HoloToolkit-Unity wiki](https://github.com/Microsoft/HoloToolkit-Unity/wiki) if you think it will be useful for other developers.
 
+# Validating Changes
+## Build Affected Packages
+In the near future, the Mixed Reality Toolkit will have a formalized packaging story. At this point in time, validating a new change will require building MRTK packages locally. To do this, see [**Generating Nuget Packages**](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/Generating-Nuget-Packages).
+
+## Running Tests
+coming soon...
+
 # Pull request
 
 Start a GitHub pull request to merge your topic branch into the release's development branch (as identified above). 
