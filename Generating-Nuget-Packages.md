@@ -1,3 +1,8 @@
+# The Mixed Reality Toolkit Packaging Story
+Contributors to the Mixed Reality Toolkit are in the process of setting up a more robust packaging story for distributing components. Tooling for creating NuGet packages is still under construction. The most recent instructions can be found below.
+
+>Note: Building the artifacts is **NOT** currently a required step in validating new contributions to the Mixed Reality Toolkit. Long term, after this new packaging story is completed, building the artifacts will become a required step in validating changes.
+
 # Building the Artifacts
 
 ## Requirements
