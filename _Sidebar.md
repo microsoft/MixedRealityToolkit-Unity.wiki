@@ -10,6 +10,7 @@
 
 **Development**
 * [[How to Contribute]]
+    * [[Generating Nuget Packages]]
 * [[Feedback Channels]]
 * [[Code Organization]]
 * [[Coding Guidelines]]
