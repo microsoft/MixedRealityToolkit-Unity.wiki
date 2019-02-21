@@ -2,7 +2,7 @@
 
 If Unity scene content feels poorly aligned in the physical world across devices, there is some built in functionality within the Marker Spatial Coordinate Service for showing debug visuals. Check 'Show Debug Visuals' in the unity editor for [MarkerSpatialCoordinateService.cs](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Scripts/SpatialCoordinates/MarkerSpatialCoordinateService.cs) and recompile to enable this functionality. 
 
-### HoloLens Debug Visuals
+### Main User (HoloLens) Debug Visuals
 On the HoloLens device, debug visuals will be shown at the following locations:
 1. At the shared scene origin
 2. At all locations markers are originally detected
