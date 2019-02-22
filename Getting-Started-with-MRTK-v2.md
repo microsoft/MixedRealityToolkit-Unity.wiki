@@ -28,7 +28,12 @@ MRTK v2 with Unity is an open source cross-platform development kit for mixed re
 
 ## Features
 
-MRTK v2 
+- [Versioning](#versioning)
+- [Modular Design](#modular-design)
+- [Core](#core)
+- [Platform Data Providers](#platform-data-providers)
+- [System Services](#system-services)
+- [Feature Packages](#feature-packages)
 
 ### Versioning
 
@@ -38,9 +43,15 @@ With the Beta 2 release of MRTK v2, we have changed our version numbering system
 
 ### Core
 
+- [Definitions](#definitions)
+- [Configuration Profile System](#configuration-profile-system)
+- [Mixed Reality Toolkit Scene Object](#mixed-reality-toolkit-scene-object]
+- [Unity Input Data Provider](#unity-input-data-provider)
+- [Mixed Reality Toolkit Standard Shader](#mixed-reality-toolkit-standard-shader)
+
 #### Definitions
 
-### Configuration Profile System
+#### Configuration Profile System
 
 #### Mixed Reality Toolkit Scene Object
 
@@ -50,6 +61,10 @@ With the Beta 2 release of MRTK v2, we have changed our version numbering system
 
 ### Platform Data Providers
 
+- [Windows Mixed Reality](#windows-mixed-reality)
+- [Windows Voice](#windows-voice)
+- [OpenVR](#openvr)
+
 #### Windows Mixed Reality
 
 #### Windows Voice
@@ -57,6 +72,12 @@ With the Beta 2 release of MRTK v2, we have changed our version numbering system
 #### OpenVR
 
 ### System Services
+
+- [Boundary]
+- [Diagnostics]
+- [Input]
+- [Spatial Awareness]
+- [Teleportation]
 
 #### Boundary
 
@@ -69,6 +90,11 @@ With the Beta 2 release of MRTK v2, we have changed our version numbering system
 #### Teleportation
 
 ### Feature Packages
+
+- [Audio]
+- [Solvers]
+- [User Experience Controls](#user-experience-controls)
+- [Standard Assets]
 
 #### Audio
 
