@@ -7,7 +7,11 @@ This article will get you started using Mixed Reality Toolkit (MRTK) v2 and Unit
 - [Getting Started](#getting-started)
 
 ## Minimum Requirements
-_coming soon_
+
+- [Unity](https://unity3d.com/get-unity/download) 2018.3.x or later
+- [Microsoft Visual Studio 2017](https://visualstudio.microsoft.com) Community, Professional or Enterprise
+- Windows SDK 10.0.17763 or later
+- Windows 10 1803 or later
 
 ## Features
 _coming soon_
