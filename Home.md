@@ -2,12 +2,10 @@
 
 ## Some useful links 
 
-### MRTK Teams Conversation
-Join us on [Microsoft Teams](https://teams.microsoft.com/l/team/19%3a05c560cf641e4f9d89c729f1dd9a933a%40thread.skype/conversations?groupId=b5944b39-8572-4ce8-a53f-7ba86d4a9561&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47)!
+### Feedback Channels
+If you have questions or experience issues using the MRTK, feel free to reach out via one of our [[Feedback Channels]]!
 
-You can always find helpful admins and community members there to answer any questions you may have! 
-
-### Some quick links:
+### Quick links:
 * [[Prepare your PC for MR Development]]
 * [[Get started with MRTK]] 
 * [Learn more about Windows Mixed Reality](https://developer.microsoft.com/en-us/windows/mixed-reality)
