@@ -8,7 +8,18 @@ Contributors to the Mixed Reality Toolkit are in the process of setting up a mor
 ## Requirements
 
 ### NuGet
-[NuGet](https://www.nuget.org/downloads) is the package manager for .Net and you'll need to have it available in the PATH.
+[NuGet](https://www.nuget.org/downloads) is the package manager for .Net. You will need to declare the directory containing nuget.exe in your windows PATH variable in order for nuget.exe to resolve correctly in the below PowerShell build script.
+
+After installing NuGet, you can add it to your PATH variable via the following:
+1. Open 'Edit your system environment variables' from the windows start menu
+2. In the 'System Properties' Dialogue, select the Advanced tab
+3. Select the 'Environment Variables...' button
+4. Find 'Path' under your user variables
+5. Choose to 'Edit' the 'Path' variable value
+6. Add a 'New' item to the 'Path' variable that is the directory where nuget.exe is located
+7. Reopen any PowerShell windows
+8. Confirm nuget now resolves as a command in your PowerShell window by running 'get-command nuget'
+>Note: Command Window and PowerShell both resolve PATH variables when opened. Any changes to the PATH variable will require closing and reopening Command and PowerShell windows for things to resolve correctly.
 
 ### UnitySetup
 The build process leverages [UnitySetup](https://www.powershellgallery.com/packages/UnitySetup), an OSS PowerShell Module from Microsoft. 
