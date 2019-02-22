@@ -85,13 +85,19 @@ The Mixed Reality Toolkit's Boundary System provides a visual indication of the 
 
 #### Diagnostics
 
+The Mixed Reality Toolkit's Diagnostics System enables in-application performance and diagnostic analysis that is updated based on where in the experience you are looking. The diagnostics system features a customized version of the [Visual Profiler](https://github.com/Microsoft/VisualProfiler-Unity).
+
 #### Input
+
+The Mixed Reality Toolkit's Input System delivers an action oriented approach that enables multiple controller types to have behaviors mapped to natural control layouts. It also provides support for enabling speech control in your applications.
 
 #### Spatial Awareness
 
 The Mixed Reality Toolkit's Spatial Awareness System enables applications to interact with surfaces in the user's world. From placing items on real-world surfaces to opening magic windows in walls, spatial awareness helps immerse users in your application.
 
 #### Teleportation
+
+The Mixed Reality Toolkit's Teleportation System enables users to comfortably move about virtual reality experiences by teleporting from place to place.
 
 ### Feature Packages
 
