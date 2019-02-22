@@ -91,10 +91,10 @@ With the Beta 2 release of MRTK v2, we have changed our version numbering system
 
 ### Feature Packages
 
-- [Audio]
-- [Solvers]
+- [Audio](#audio)
+- [Solvers](#solvers)
 - [User Experience Controls](#user-experience-controls)
-- [Standard Assets]
+- [Standard Assets](#standard-assets)
 
 #### Audio
 
