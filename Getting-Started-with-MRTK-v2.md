@@ -45,7 +45,7 @@ With the Beta 2 release of MRTK v2, we have changed our version numbering system
 
 - [Definitions](#definitions)
 - [Configuration Profile System](#configuration-profile-system)
-- [Mixed Reality Toolkit Scene Object](#mixed-reality-toolkit-scene-object]
+- [Mixed Reality Toolkit Scene Object](#mixed-reality-toolkit-scene-object)
 - [Unity Input Data Provider](#unity-input-data-provider)
 - [Mixed Reality Toolkit Standard Shader](#mixed-reality-toolkit-standard-shader)
 
