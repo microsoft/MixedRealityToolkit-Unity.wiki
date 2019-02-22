@@ -114,4 +114,5 @@ Standard Assets are a collection of materials, textures, fonts, sounds, models a
 
 ## See Also
 
+- [Getting Started with MRTK v2](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/Getting-Started-with-MRTK-v2)
 - [MRTK Packages](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/MRTK-Packages)
