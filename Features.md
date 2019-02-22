@@ -51,9 +51,15 @@ The Mixed Reality Toolkit Standard Shader is a highly optimized shader that deli
 
 ### Windows Mixed Reality
 
+Providing support for Microsoft HoloLens and Windows Mixed Reality immersive headsets, the Windows Mixed Reality provider delivers support for motion controllers, spatial mapping and other features of the Windows Mixed Reality platform.
+
 ### Windows Voice
 
+The Windows Voice provider enables using the Windows speech platform.
+
 ### OpenVR
+
+The OpenVR provider enables support for a wide variety of virtual reality hardware from many of the top hardware manufacturers.
 
 ## System Services
 
@@ -92,10 +98,20 @@ The Mixed Reality Toolkit's Teleportation System enables users to comfortably mo
 
 ### Audio
 
+Audio features include special effect scripts that can help make your experiences deeply immersive and compelling.
+
 ### Solvers
+
+Solvers provide a wide variety of behaviors that simplify application development. Surface magnetism, maintaining constant object side, etc. are examples of commonly used solvers.
 
 ### User Experience Controls
 
+User interaction is an important part of many experiences. MRTK provides attractive, easy to use components to enable user interaction.
+
 ### Standard Assets
 
+Standard Assets are a collection of materials, textures, fonts, sounds, models and other resources that are ready to be used in any application.
+
 ## See Also
+
+- [MRTK Packages](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/MRTK-Packages)
