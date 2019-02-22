@@ -1,8 +1,15 @@
 # Welcome to the Mixed Reality Toolkit version 2!
 
-This article will get you started using Mixed Reality Toolkit (MRTK) v2 and Unity to create Mixed Reality applications that run across multiple devices. It will also introduce you to many of the great features of the Mixed Reality Toolkit and how to configure it for your needs.
+This article will get you started using Mixed Reality Toolkit (MRTK) v2 and Unity to create mixed reality applications that run across multiple devices. It will also introduce you to many of the great features of the Mixed Reality Toolkit and how to configure it for your needs.
+
+## Introduction
+
+The MRTK is an amazing open source toolkit that was first introduced when the Microsoft HoloLens was released, and would not be where it is today without the hard work of our developer community who have contributed to it. Over the past 3 years, we have listened to the feedback of our developer community, and built MRTK v2 to take the biggest concerns into account. 
+
+The MRTK v2 with Unity is an open source cross-platform development kit for mixed reality applications.  MRTK V2 is intended to accelerate development of applications targeting Microsoft HoloLens, Windows Mixed Reality immersive (VR) headsets and OpenVR. The project is aimed at reducing barriers to entry to create mixed reality applications and contribute back to the community as we all grow.
 
 - [Minimum Requirements](#minimum-requirements)
+- [Supported Devices](#supported-devices)
 - [Features](#features)
 - [Getting Started](#getting-started)
 
@@ -12,6 +19,12 @@ This article will get you started using Mixed Reality Toolkit (MRTK) v2 and Unit
 - [Microsoft Visual Studio 2017](https://visualstudio.microsoft.com) Community, Professional or Enterprise
 - Windows SDK 10.0.17763 or later
 - Windows 10 1803 or later
+
+## Supported Devices
+
+- Microsoft HoloLens
+- Windows Mixed Reality immersive (VR) headsets
+- OpenVR
 
 ## Features
 _coming soon_
