@@ -17,7 +17,7 @@ The MRTK v2 with Unity is an open source cross-platform development kit for mixe
 
 - [Unity](https://unity3d.com/get-unity/download) 2018.3.x or later
 - [Microsoft Visual Studio 2017](https://visualstudio.microsoft.com) Community, Professional or Enterprise
-- Windows SDK 10.0.17763 or later
+- Windows SDK 10.0.17134 or later
 - Windows 10 1803 or later
 
 ## Supported Devices
