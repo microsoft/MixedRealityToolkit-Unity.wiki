@@ -22,6 +22,7 @@
 
 **Documentation**
 * [[Getting Started With MRTK v2]]
+    * [[Features]]
 * Services
     * [[Boundary System]]
         * Implementing a Custom Boundary System
