@@ -31,7 +31,7 @@ Install-Module UnitySetup -Scope CurrentUser
 ```
 
 ### Git
-If you do not specify a version, then [Git](https://git-scm.com/downloads) is used to find relevant tags. In this case it will need to be available in the PATH.
+If you do not specify a version, then [Git](https://git-scm.com/downloads) is used to find relevant tags. In this case it will need to be available in the PATH. See the above instructions for setting up NuGet to understand how to set the PATH variable for Git.exe
 
 ## Run the Build
 Simply execute the build script as such:
