@@ -73,11 +73,11 @@ With the Beta 2 release of MRTK v2, we have changed our version numbering system
 
 ### System Services
 
-- [Boundary]
-- [Diagnostics]
-- [Input]
-- [Spatial Awareness]
-- [Teleportation]
+- [Boundary](#boundary)
+- [Diagnostics](diagnostics)
+- [Input](#input)
+- [Spatial Awareness](#spatial-awareness)
+- [Teleportation](#teleportation)
 
 #### Boundary
 
