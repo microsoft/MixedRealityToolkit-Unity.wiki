@@ -81,11 +81,15 @@ With the Beta 2 release of MRTK v2, we have changed our version numbering system
 
 #### Boundary
 
+The Mixed Reality Toolkit's Boundary System provides a visual indication of the user's virtual reality playspace within your applications. Boundary visualizations can help users stay comfortable and oriented in their experiences by providing visual indications of the real-world space.
+
 #### Diagnostics
 
 #### Input
 
 #### Spatial Awareness
+
+The Mixed Reality Toolkit's Spatial Awareness System enables applications to interact with surfaces in the user's world. From placing items on real-world surfaces to opening magic windows in walls, spatial awareness helps immerse users in your application.
 
 #### Teleportation
 
