@@ -4,9 +4,9 @@ This article will get you started using Mixed Reality Toolkit (MRTK) v2 and Unit
 
 ## Introduction
 
-The MRTK is an amazing open source toolkit that was first introduced when the Microsoft HoloLens was released, and would not be where it is today without the hard work of our developer community who have contributed to it. Over the past 3 years, we have listened to the feedback of our developer community, and built MRTK v2 to take the biggest concerns into account. 
+MRTK is an amazing open source toolkit that was first introduced when the Microsoft HoloLens was released, and would not be where it is today without the hard work of our developer community who have contributed to it. Over the past 3 years, we have listened to the feedback of our developer community, and built MRTK v2 to take the biggest concerns into account. 
 
-The MRTK v2 with Unity is an open source cross-platform development kit for mixed reality applications.  MRTK V2 is intended to accelerate development of applications targeting Microsoft HoloLens, Windows Mixed Reality immersive (VR) headsets and OpenVR. The project is aimed at reducing barriers to entry to create mixed reality applications and contribute back to the community as we all grow.
+MRTK v2 with Unity is an open source cross-platform development kit for mixed reality applications.  MRTK V2 is intended to accelerate development of applications targeting Microsoft HoloLens, Windows Mixed Reality immersive (VR) headsets and OpenVR. The project is aimed at reducing barriers to entry to create mixed reality applications and contribute back to the community as we all grow.
 
 - [Minimum Requirements](#minimum-requirements)
 - [Supported Devices](#supported-devices)
@@ -27,11 +27,61 @@ The MRTK v2 with Unity is an open source cross-platform development kit for mixe
 - OpenVR
 
 ## Features
-_coming soon_
+
+MRTK v2 
+
+### Versioning
+
+With the Beta 2 release of MRTK v2, we have changed our version numbering system to use [Semantic Versioning v2](https://semver.org). With this change, it will become clear from looking at the version number whether or not you can expect breaking changes to be contained. For example, when the major version changes from 2 to 3, you can expect that there is a high likelihood of API changes that may impact your application. We will provide migration guidance in the form of documentation and will strive to maintain source compatibility where possible, using the ObsoleteAttribute to indicate the new guidance.
+
+### Modular Design
+
+### Core
+
+#### Definitions
+
+### Configuration Profile System
+
+#### Mixed Reality Toolkit Scene Object
+
+#### Unity Input Data Provider
+
+#### Mixed Reality Toolkit Standard Shader
+
+### Platform Data Providers
+
+#### Windows Mixed Reality
+
+#### Windows Voice
+
+#### OpenVR
+
+### System Services
+
+#### Boundary
+
+#### Diagnostics
+
+#### Input
+
+#### Spatial Awareness
+
+#### Teleportation
+
+### Feature Packages
+
+#### Audio
+
+#### Solvers
+
+#### User Experience Controls
+
+#### Standard Assets
 
 ## Getting Started
+
 _coming soon_
 
 ## Conclusion
 
-## See Also
+The Microsoft Mixed Reality Toolkit team is excited to welcome you to MRTK v2 and look forward to continuing to work with the community and to see what you build.
