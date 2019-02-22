@@ -51,13 +51,25 @@ With the Beta 2 release of MRTK v2, we have changed our version numbering system
 
 #### Definitions
 
+Interface, class and data types for the Mixed Reality Toolkit are defined in the core. Systems, data providers and applications use these definitions to allow for easy support of multiple platforms without the need for writing a large amount of special case and duplicate code.
+
 #### Configuration Profile System
+
+The configuration profile system enables defining data provider and system service behaviors as assets that can be swapped at design and runtime.
 
 #### Mixed Reality Toolkit Scene Object
 
+The Mixed Reality Toolkit scene object is the central hub of MRTK v2. It is responsible for loading systems and providers and managing their lifetimes. Previously, the HoloToolkit required you to add in toolkit infrastructure components to your scenes that took attention away from your primary goal - creating and delivering a delightful experience.
+
+Combined with the [profile system](#configuration-profile-system), the MixedRealityToolkit object adds the appropriate objects automatically at runtime using your configured settings. The scene hierarchy stays much less cluttered during development and you can focus your energies on what matters - your content.
+
 #### Unity Input Data Provider
 
+Support for joysticks, game controller, touch screens and mice is provided by the Unity Input data provider. This is a default provider in the core.
+
 #### Mixed Reality Toolkit Standard Shader
+
+The Mixed Reality Toolkit Standard Shader is a highly optimized shader that delivers beautiful results. Comparable to Unity's Standard Shader, the MRTK Standard Shader is ideally suited for mixed reality and mobile experiences and is the foundation of virtually all of the materials provided by MRTK.
 
 ### Platform Data Providers
 
