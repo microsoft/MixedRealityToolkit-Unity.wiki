@@ -35,11 +35,19 @@ MRTK v2 with Unity is an open source cross-platform development kit for mixed re
 
 ### Install the Tools
 
+_coming soon_
+
 ### Import the Foundation
+
+_coming soon_
 
 ### Configure Your Scene
 
+_coming soon_
+
 ### Customizing the Profiles
+
+_coming soon_
 
 ## Conclusion
 
