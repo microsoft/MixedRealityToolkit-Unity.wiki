@@ -31,7 +31,7 @@ MRTK v2 with Unity is an open source cross-platform development kit for mixed re
 - [Import the Foundation](#import-the-foundation)
 - [Configure Your Scene](#configure-your-scene)
 - [Customizing the Profiles](#customizing-the-profiles)
-- [Quick Start: Examples Package](#quick-start-examples-package)
+- [Quick Start: Examples Package](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/MRTK-Examples)
 
 ### Install the Tools
 
@@ -40,101 +40,6 @@ MRTK v2 with Unity is an open source cross-platform development kit for mixed re
 ### Configure Your Scene
 
 ### Customizing the Profiles
-
-### Quick Start: Examples Package
-
-A great way to get stared with MRTK is to import and explore the examples package. The examples package contains a variety of demo scenes that can be loaded and run to help you get acquainted with the features of the MRTK foundation.
-
-- [Audio](#audio)
-- [Boundary](#boundary)
-- [Diagnostics](#diagnostics)
-- [Input](#input)
-- [Solvers](#solvers)
-- [Spatial Awareness](#spatial-awareness)
-- [Standard Shader](#standard-shader)
-- [User Experience Controls](#user-experience-controls0
-- [Utilities](#utilities)
-
-### Audio
-
-_coming soon_
-
-Supported platforms and devices
-
-- Microsoft HoloLens
-- Windows Mixed Reality Immersive
-- OpenVR
-
-### Boundary
-
-_coming soon_
-
-Supported platforms and devices
-
-- Windows Mixed Reality Immersive
-- OpenVR
-
-### Diagnostics
-
-_coming soon_
-
-Supported platforms and devices
-
-- Microsoft HoloLens
-- Windows Mixed Reality Immersive
-- OpenVR
-
-### Input
-
-_coming soon_
-
-Supported platforms and devices
-
-- Microsoft HoloLens
-- Windows Mixed Reality Immersive
-- OpenVR
-
-### Solvers
-
-_coming soon_
-
-Supported platforms and devices
-
-- Microsoft HoloLens
-- Windows Mixed Reality Immersive
-- OpenVR
-
-### Spatial Awareness
-
-_coming soon_
-
-Supported platforms and devices
-
-- Microsoft HoloLens
-
-### Standard Shader
-
-_coming soon_
-
-Supported platforms and devices
-
-- Microsoft HoloLens
-- Windows Mixed Reality Immersive
-- OpenVR
-
-### User Experience Controls
-
-_coming soon_
-
-Supported platforms and devices
-
-- Microsoft HoloLens
-- Windows Mixed Reality Immersive
-- OpenVR
-
-### Utilities
-
-_coming soon_
 
 ## Conclusion
 
@@ -150,4 +55,5 @@ The Microsoft Mixed Reality Toolkit team is excited to welcome you to MRTK v2 an
 - Input System Profile
 - [Spatial Awareness Mesh Observer Profile](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/Spatial-Awareness-Mesh-Observer-Profile)
 - Additional Service Providers Profile
+- [MRTK Examples](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/MRTK-Examples)
 
