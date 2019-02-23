@@ -3,7 +3,7 @@ The information on this page is based upon the following product versions.
 | Product  | Version   |
 |----------|-----------|
 | **HoloToolkit 2017** | 2017.4.3.0 |
-| **Mixed Reality Toolkit v2** | 2018.9.0 (Beta) |
+| **Mixed Reality Toolkit v2** | 2.0.0.0-beta2 |
 
 ## Requirements
 |                           | HTK 2017 | MRTK v2 |
