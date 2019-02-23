@@ -1,9 +1,9 @@
 HoloToolkit 2017 is our 2017 release of MRTK. This is the stable version of MRTK now. 
-Mixed Reality Toolkit 2018 is current version we are actively working on and plan to release in 2018. Beta version is available today! 
+Mixed Reality Toolkit v2 is current version we are actively working on and plan to release in Spring 2019. Beta version is available today! 
 
 Comparison table
 
-|                           | HTK 2017 | MRTK 2018 |
+|                           | HTK 2017 | MRTK v2   |
 |---------------------------|----------|-----------|
 | Supported Platform        |          |           |
 | Unity Version Requirement |          |           |
