@@ -14,7 +14,7 @@ The information on this page is based upon the following product versions.
 | **Windows 10 SDK Version**    | 17134 | 17134 |
 
 **Platforms:**
-1. Microsoft*  HoloLens
+1. Microsoft HoloLens
 2. Microsoft Immersive headsets (IHMD)
 3. OpenVR platforms (HTC Vive / Oculus Rift)
 
