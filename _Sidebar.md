@@ -46,7 +46,7 @@
         * [[Spatial Awareness Mesh Observer Profile]]
     * [[MRTK Packages]]
 
-**MRTK v2Migration**
+**MRTK v2 Migration**
 * [[Which MRTK Release should I use]]
 * [[HoloToolkit 2017 vs MixedRealityToolkit v2]]
 * [[Moving your Project from HoloToolkit 2017 to MixedRealityToolkit v2]]
