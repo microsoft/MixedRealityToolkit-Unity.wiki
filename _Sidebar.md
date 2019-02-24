@@ -48,5 +48,5 @@
 
 **MRTK v2Migration**
 * [[Which MRTK Release should I use]]
-* [[HoloToolKit 2017 vs MixedRealityToolkit v2]]
-* [[Moving your Project from HoloToolKit 2017 to MixedRealityToolKit v2]]
+* [[HoloToolkit 2017 vs MixedRealityToolkit v2]]
+* [[Moving your Project from HoloToolkit 2017 to MixedRealityToolkit v2]]
