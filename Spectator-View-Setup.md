@@ -1,24 +1,43 @@
-## Example Unity Scene
+# Requirements
+### HoloLens
+1. Windows PC
+2. HoloLens
+3. [Visual Studio 2017](https://visualstudio.microsoft.com/vs/) installed on the PC
+4. [Unity](https://unity3d.com/get-unity/download) installed on the PC
+
+### iOS
+1. Mac
+2. ARM64 iOS Device that supports [AR Kit](https://developer.apple.com/library/archive/documentation/DeviceInformation/Reference/iOSDeviceCompatibility/DeviceCompatibilityMatrix/DeviceCompatibilityMatrix.html)
+3. [Unity](https://unity3d.com/get-unity/download) installed on the Mac
+4. [XCode](https://developer.apple.com/xcode/) installed on the Mac
+5. Obtain an [apple developer license](https://developer.apple.com/programs/enroll/)
+
+### Android
+1. Windows PC or Mac
+2. Android Device that supports [AR Core](https://developers.google.com/ar/discover/supported-devices)
+3. [Android Studio](https://developer.android.com/studio)
+
+# Example Unity Scene
 Spectator View currently has one [example scene](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Examples/ExampleScene.unity). It may be worth compiling and running said scene before attempting to setup your own Spectator View experience.
 
-## Setup
+# Setup
 coming soon...
 
-## Building
+# Building
 Spectator View contains a [PlatformSwitcherEditor](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Scripts/Editor/PlatformSwitcherEditor.cs) Unity editor component that can assist in switching between platforms. Toggling platforms with said component should apply any needed build configuration settings as well as any platform specific capabilities.
 
 ![Spectator View Platform Switcher](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/spectatorViewPlatformSwitcher.png)
 
-### HoloLens
+## HoloLens
 After using the Platform Switcher to specify the HoloLens platform, Spectator View shouldn't require any additional customization when compared to other HoloLens projects. To generate a visual studio solution with Unity use File -> Build Settings -> Build. Then open the generated solution in visual studio, compile and deploy.
 
 ![Spectator View HoloLens Build Settings](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/spectatorViewHoloLensBuildSettings.png)
 
-### iOS
+## iOS
 details coming soon...
 >Note: Building an iOS Spectator View experience will require a Mac and XCode.
 
-### Android
+## Android
 Unlike iOS, an Android Spectator View experience can be compiled and deployed entirely from a PC. However, for Spectator View's android recording component to work, you will need to export the project from Unity and compile/deploy the experience with Android Studio. Unity did not have an obvious choice for Android screen capture when beginning the Android Spectator View experience. A custom activity, [ScreenRecorderActivity.java](https://github.com/Microsoft/MixedRealityToolkit-Unity/tree/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Plugins/Android), was created to bridge this feature gap. For more information on setting up/using custom android activities, see [Unity's documentation](https://docs.unity3d.com/Manual/AndroidUnityPlayerActivity.html).
 
 ![Spectator View Android Build Settings](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/spectatorViewAndroidBuildSettings.png)
