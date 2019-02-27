@@ -38,13 +38,13 @@ The first step to import the Mixed Reality Toolkit Foundation is to [download th
 
 After downloading, start Unity.
 
-From the Assets menu, select Import Custom Package, navigate to the foundation package (latest version is Microsoft.MixedReality.Toolkit.Unity.Foundation-v2.0.0-Beta2.unitypackage) and click Ok.
+From the ****Assets**** menu, select ****Import Custom Package****, navigate to the foundation package you downloaded (latest version is ****Microsoft.MixedReality.Toolkit.Unity.Foundation-v2.0.0-Beta2.unitypackage****) and click ****Ok****.
 
 _image coming soon_
 
 ### Configure Your Scene
 
-Initially, your Unity scene will not be configured for the Mixed Reality Toolkit. The easiest way to configure your scene is to use the Mixed Reality Toolkit menu's Configure option.
+Initially, your Unity scene will not be configured for the Mixed Reality Toolkit. The easiest way to configure your scene is to use the ****Mixed Reality Toolkit**** menu's ****Configure**** option.
 
 _image coming soon_
 
