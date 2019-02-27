@@ -27,23 +27,26 @@ MRTK v2 with Unity is an open source cross-platform development kit for mixed re
 
 ## Getting Started
 
-- [Install the Tools](#install-the-tools)
-- [Import the Foundation](#import-the-foundation)
+- [Import the Mixed Reality Toolkit Foundation](#import-the-mixed-reality-toolkit-foundation)
 - [Configure Your Scene](#configure-your-scene)
 - [Customizing the Profiles](#customizing-the-profiles)
 - [Quick Start: Examples Package](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/MRTK-Examples)
 
-### Install the Tools
+### Import the Mixed Reality Toolkit Foundation
 
-_coming soon_
+The first step to import the Mixed Reality Toolkit Foundation is to [download the latest release](https://github.com/Microsoft/MixedRealityToolkit-Unity/releases/tag/v2.0.0-Beta2) (you only need to do this once).
 
-### Import the Foundation
+After downloading, start Unity.
 
-_coming soon_
+From the Assets menu, select Import Custom Package, navigate to the foundation package (latest version is Microsoft.MixedReality.Toolkit.Unity.Foundation-v2.0.0-Beta2.unitypackage) and click Ok.
+
+_image coming soon_
 
 ### Configure Your Scene
 
-_coming soon_
+Initially, your Unity scene will not be configured for the Mixed Reality Toolkit. The easiest way to configure your scene is to use the Mixed Reality Toolkit menu's Configure option.
+
+_image coming soon_
 
 ### Customizing the Profiles
 
