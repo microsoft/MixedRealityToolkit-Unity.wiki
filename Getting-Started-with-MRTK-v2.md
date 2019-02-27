@@ -30,6 +30,7 @@ MRTK v2 with Unity is an open source cross-platform development kit for mixed re
 - [Import the Mixed Reality Toolkit Foundation](#import-the-mixed-reality-toolkit-foundation)
 - [Configure Your Scene](#configure-your-scene)
 - [Customizing the Profiles](#customizing-the-profiles)
+- [Test the Default Scene](#test-the-default-scene)
 - [Quick Start: Examples Package](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/MRTK-Examples)
 
 ### Import the Mixed Reality Toolkit Foundation
@@ -49,6 +50,10 @@ Initially, your Unity scene will not be configured for the Mixed Reality Toolkit
 _image coming soon_
 
 ### Customizing the Profiles
+
+_coming soon_
+
+### Test the Default Scene
 
 _coming soon_
 
