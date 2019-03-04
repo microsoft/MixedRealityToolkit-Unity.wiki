@@ -11,14 +11,11 @@ If you have questions or experience issues using the MRTK, feel free to reach ou
 * [Learn more about Windows Mixed Reality](https://developer.microsoft.com/en-us/windows/mixed-reality)
 * [[Leverage the power of Cloud]]
 
-
 The MixedRealityToolkit currently recommends Unity Editor [2018.3.7f1](https://unity3d.com/unity/whats-new/2018.3.7)
 
 Download the latest version of the MixedRealityToolkit: https://github.com/Microsoft/MixedRealityToolkit-Unity/releases
 
-[Installation Guide](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/mrtk_release/GettingStarted.md)
-
-[Upgrade Guide](Upgrade-Guide)
+[Getting Started Guide](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/Getting-Started-with-MRTK-v2)
 
 ### Let's use the wiki to make it easier for developers to:
 
@@ -29,10 +26,3 @@ Download the latest version of the MixedRealityToolkit: https://github.com/Micro
 ### Useful building blocks in Mixed Reality Toolkit
 https://medium.com/@dongyoonpark/open-source-building-blocks-for-windows-mixed-reality-experiences-hololens-mixedrealitytoolkit-28a0a16ebb61
 ![](https://cdn-images-1.medium.com/max/2000/1*Z83JYRokg7nis5UoSdqdQQ.png)
-
-### Following pages will contain information specific to HoloToolkit components:
-
-1. [Input](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/Input)
-2. [Sharing](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/Sharing)
-3. [Spatial Mapping](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/Spatial-Mapping)
-4. [Spatial Sound](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/Spatial-Sound)
