@@ -12,13 +12,11 @@ If you have questions or experience issues using the MRTK, feel free to reach ou
 * [[Leverage the power of Cloud]]
 
 
-The MixedRealityToolkit currently recommends Unity Editor [2018.3.4f1](https://unity3d.com/unity/whats-new/2018.3.4)
-
-With a minimum requirement of Unity Editor [5.6.3p4](https://unity3d.com/unity/qa/patch-releases/5.6.3p4)
+The MixedRealityToolkit currently recommends Unity Editor [2018.3.7f1](https://unity3d.com/unity/whats-new/2018.3.7)
 
 Download the latest version of the MixedRealityToolkit: https://github.com/Microsoft/MixedRealityToolkit-Unity/releases
 
-[Installation Guide](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/htk_release/GettingStarted.md)
+[Installation Guide](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/mrtk_release/GettingStarted.md)
 
 [Upgrade Guide](Upgrade-Guide)
 
