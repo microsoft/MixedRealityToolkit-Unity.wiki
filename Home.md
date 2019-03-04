@@ -12,7 +12,7 @@ If you have questions or experience issues using the MRTK, feel free to reach ou
 * [[Leverage the power of Cloud]]
 
 
-The MixedRealityToolkit currently recommends Unity Editor [2017.4 LTS](https://unity3d.com/unity/qa/lts-releases?_ga=2.232366554.476940761.1527617720-289721018.1521153098)
+The MixedRealityToolkit currently recommends Unity Editor [2018.3.4f1](https://unity3d.com/unity/whats-new/2018.3.4)
 
 With a minimum requirement of Unity Editor [5.6.3p4](https://unity3d.com/unity/qa/patch-releases/5.6.3p4)
 
