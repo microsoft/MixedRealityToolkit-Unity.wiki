@@ -8,6 +8,8 @@ Please refer to the sidebar for details on Project Management and Contributing t
 
 If you are looking for information on using MRTK, please visit our [Documentation Portal](https://microsoft.github.io/MixedRealityToolkit-Unity/Documentation/GettingStartedWithTheMRTK.html)
 
+# 
+
 If you are looking to get help from our developer team and community, there are many great options! 
 
 We have an active [Slack Channel](https://holodevelopers.slack.com/) to answer questions and share out the latest thinking from the dev team. 
