@@ -10,9 +10,7 @@ If you are looking for information on using MRTK, please visit our [Documentatio
 
 # 
 
-If you are looking to get help from our developer team and community, there are many great options! 
-
-We have an active [Slack Channel](https://holodevelopers.slack.com/) to answer questions and share out the latest thinking from the dev team. 
+Join us on [Slack](https://holodevelopers.slack.com/) where our developers are actively are actively answering questions and sharing out the latest thinking from the dev team. 
 
 [Stack Overflow](https://stackoverflow.com/questions/tagged/mrtk) is a great place to ask for how-to using MRTK or troubleshooting an issue. Use the tag "mrtk" for it show up in the developer team's sights.
 
