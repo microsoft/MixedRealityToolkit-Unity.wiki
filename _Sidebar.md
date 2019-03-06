@@ -8,16 +8,16 @@
 * [[Release Process]]
 * [[Running the Endgame]]
 
-**Development**
+**Contributing**
 * [[How to Contribute]]
-    * [[Generating Nuget Packages]]
+* [[Submitting Bugs and Suggestions]]
 * [[Feedback Channels]]
 * [[Code Organization]]
 * [[Coding Guidelines]]
 * [[Coding Standards]]
-* [[Packaging]]
 * [[Branch Guide]]
 * [[Smoke Test]]
+* [[Extension Guidelines]]
 * [[Contributor License Agreement]]
 
 **Documentation**
