@@ -9,6 +9,8 @@ If you have questions or experience issues using the MRTK, feel free to reach ou
 * [[Getting Started with MRTK v2]]
 * [Learn more about Windows Mixed Reality](https://developer.microsoft.com/en-us/windows/mixed-reality)
 * [[Leverage the power of Cloud]]
+* [Guides Documentation](https://microsoft.github.io/MixedRealityToolkit-Unity/Documentation/GettingStartedWithTheMRTK.html)
+* [Api Documentation](https://microsoft.github.io/MixedRealityToolkit-Unity/Documentation/Architecture/SpatialAwareness/SpatialAwarenessSystemArchitecture.html)
 
 The MixedRealityToolkit currently recommends Unity Editor [2018.3.7f1](https://unity3d.com/unity/whats-new/2018.3.7)
 
