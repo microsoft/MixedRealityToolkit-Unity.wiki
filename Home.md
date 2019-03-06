@@ -1,9 +1,9 @@
-# Welcome to the MixedRealityToolkit-Unity wiki!
+# MRTK - Mixed Reality Toolkit 
+Foundational components, interactions and UI controls that follow best design practices, to makes it easy for developers of all levels to build cross platform mixed reality experiences with Unity. 
 
-## Some useful links 
+Welcome to the MRTK Wiki. If you are looking for more information on using MRTK, please refer to the Overview section on top. 
 
-### Feedback Channels
-If you have questions or experience issues using the MRTK, feel free to reach out via one of our [[Feedback Channels]]!
+For anyone wishing to contribute to the MRTK project by submitting bug reports, suggesting new features, building extensions, or even submitting pull request, pleas refer to the sidebar for details on Project Management and Contributing to MRTK.
 
 ### Quick links:
 * [[Getting Started with MRTK v2]]
@@ -25,3 +25,6 @@ Download the latest version of the MixedRealityToolkit: https://github.com/Micro
 ### Useful building blocks in Mixed Reality Toolkit
 https://medium.com/@dongyoonpark/open-source-building-blocks-for-windows-mixed-reality-experiences-hololens-mixedrealitytoolkit-28a0a16ebb61
 ![](https://cdn-images-1.medium.com/max/2000/1*Z83JYRokg7nis5UoSdqdQQ.png)
+
+### Feedback Channels
+If you have questions or experience issues using the MRTK, feel free to reach out via one of our [[Feedback Channels]]!
