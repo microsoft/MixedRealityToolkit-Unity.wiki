@@ -33,6 +33,7 @@
         * Implementing a Custom Spatial Awareness System
     * Teleport System
 * Extensions
+    * [[Creating a new Extension]]
     * [[Spectator View (Refactor)]]
         * [[Spectator View Architecture]]
         * [[Spectator View Setup]]
