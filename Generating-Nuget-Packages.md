@@ -19,7 +19,12 @@ After installing NuGet, you can add it to your PATH variable via the following:
 6. Add a 'New' item to the 'Path' variable that is the directory where nuget.exe is located
 7. Reopen any PowerShell windows
 8. Confirm nuget now resolves as a command in your PowerShell window by running 'get-command nuget'
->Note: Command Window and PowerShell both resolve PATH variables when opened. Any changes to the PATH variable will require closing and reopening Command and PowerShell windows for things to resolve correctly.
+>Note 1: Command Window and PowerShell both resolve PATH variables when opened. Any changes to the PATH variable will require closing and reopening Command and PowerShell windows for things to resolve correctly.
+
+>Note 2: Further steps will show how to build NuGet packages related to the MRTK. You can also build your own NuGet packages in a command window by running the following:
+```nuget
+nuget pack package.nuspec -Symbols
+```
 
 ### UnitySetup
 The build process leverages [UnitySetup](https://www.powershellgallery.com/packages/UnitySetup), an OSS PowerShell Module from Microsoft. 
