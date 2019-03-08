@@ -22,7 +22,7 @@
 >Microsoft.MixedReality.Toolkit.Extensions.**ExtensionName**
 
 ## Plugins
-The success of an extension/its adoption in the community will be influenced by how easy it is to consume. That going said, its preferred to avoid adding any precompiled binaries directly to the MRTK repo. The correct mechanism for distributing each binary will likely be handled case by case. But some general practices for distributing are the following:
+The success of an extension/its adoption in the community will be influenced by how easy it is to consume. That going said, its preferred to avoid adding any precompiled binaries directly to the MRTK repo. The correct mechanism for distributing each binary will likely be handled case by case. But some general practices for distributing plugin binaries are the following:
 ### Open Source Binaries
 If a component requires open source binaries, add instructions for obtaining the associated project, building the components and bringing the needed binaries into Unity to a ReadMe.md file within the extension asset directory. Also prepare to help with issues related to regressions in this process. Many of the MRTK community members would prefer to avoid compiling non-Unity code, so creating and posting a NuGet package containing these dll's would still be preferred (see below). 
 ### Closed Source Binaries
