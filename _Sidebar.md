@@ -45,7 +45,8 @@
         * [[Boundary Visualization Profile]]
         * [[Diagnostic System Profile]]
         * [[Spatial Awareness Mesh Observer Profile]]
-    * [[MRTK Packages]]
+* [[MRTK Packages]]
+    * [[Generating Nuget Packages]]
 
 **MRTK v2 Migration**
 * [[Which MRTK Release should I use]]
