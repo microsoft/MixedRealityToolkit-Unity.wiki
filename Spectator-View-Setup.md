@@ -29,6 +29,15 @@ Spectator View contains a [PlatformSwitcherEditor](https://github.com/Microsoft/
 ![Spectator View Platform Switcher](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/spectatorViewPlatformSwitcher.png)
 
 ## HoloLens
+### Build the native plugin in Visual Studio
+The HoloLens flavor of spectator view requires building/obtaining SpectatorViewPlugin.dll and all of its dependencies:
+1) Clone https://github.com/Microsoft/MixedRealityToolkit
+2) Checkout feature/spectatorView in the MixedRealityToolkit (not the MixedRealityToolkit-Unity repo)
+3) Compile and obtain the associated opencv dependencies via vcpkg by following these [instructions](https://github.com/Microsoft/MixedRealityToolkit/tree/feature/spectatorView/SpectatorViewPlugin)
+3) Build a x86 Release version of SpectatorViewPlugin in visual studio with [SpectatorViewPlugin.sln](https://github.com/Microsoft/MixedRealityToolkit/blob/feature/spectatorView/SpectatorViewPlugin/SpectatorViewPlugin/SpectatorViewPlugin.sln) after obtaining the opencv dependencies
+4) Copy all output binaries into a Plugins\WSA\x86 directory in your unity assets folder (Typically the output binaries are dropped into MixedRealityToolkit\SpectatorViewPlugin\SpectatorViewPlugin\Release\SpectatorViewPlugin\ by visual studio, but this folder may vary between different local development setups\visual studio configurations)
+
+### Build the unity scene
 After using the [PlatformSwitcherEditor](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/feature/spectatorView/Assets/MixedRealityToolkit.Extensions/SpectatorView/Scripts/Editor/PlatformSwitcherEditor.cs) to specify the HoloLens platform, Spectator View shouldn't require any additional customization when compared to other HoloLens projects. To generate a visual studio solution with Unity use File -> Build Settings -> Build. Then open the generated solution in visual studio, compile and deploy.
 
 ![Spectator View HoloLens Build Settings](https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/wikiFiles/Documentation/images/spectatorViewHoloLensBuildSettings.png)
