@@ -21,3 +21,5 @@ Join us on [Slack](https://holodevelopers.slack.com/) where our developers are a
 
 For issues related to Windows Mixed Reality that aren't directly related to the MRTK, check out the [Windows Mixed Reality Developer Forum](https://forums.hololens.com/)
 
+You can also check out our [Reddit channel](https://www.reddit.com/r/Mixed_Reality_Toolkit/) 
+
