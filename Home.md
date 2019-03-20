@@ -11,7 +11,7 @@ Please refer to the sidebar for details on Project Management and Contributing t
 If you are looking to use MRTK for Windows Mixed Reality (HoloLens, HoloLens 2, WMR Headset), please visit [Windows Mixed Reality Developer Page](https://docs.microsoft.com/en-us/windows/mixed-reality/)
 # Documentation
 
-If you are looking for information on using MRTK, please visit our [Documentation Portal](https://microsoft.github.io/MixedRealityToolkit-Unity/Documentation/GettingStartedWithTheMRTK.html)
+If you are looking for information about MRTK, please visit our [Documentation Portal](https://microsoft.github.io/MixedRealityToolkit-Unity/Documentation/GettingStartedWithTheMRTK.html)
 
 # Feedback Channels 
 
