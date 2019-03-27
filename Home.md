@@ -6,20 +6,23 @@ The pages here are primarily intended for those who wishes to contribute to the 
 
 Please refer to the sidebar for details on Project Management and Contributing to MRTK.
 
-# Developer Page
 
-If you are looking to use MRTK for Windows Mixed Reality (HoloLens, HoloLens 2, WMR Headset), please visit [Windows Mixed Reality Developer Page](https://docs.microsoft.com/en-us/windows/mixed-reality/)
-# Documentation
+If you are looking for information on how to use MRTK please see our [How-go Guides](https://microsoft.github.io/MixedRealityToolkit-Unity/Documentation/GettingStartedWithTheMRTK.html)
 
-If you are looking for information about MRTK, please visit our [Documentation Portal](https://microsoft.github.io/MixedRealityToolkit-Unity/Documentation/GettingStartedWithTheMRTK.html)
+If you are looking to learn about architecture of MRTK , please see our [Architecture Docs](https://microsoft.github.io/MixedRealityToolkit-Unity/Documentation/Architecture/SpatialAwareness/SpatialAwarenessSystemArchitecture.html)
 
 # Feedback Channels 
 
-Join us on [Slack](https://holodevelopers.slack.com/) where our developers are actively are actively answering questions and sharing out the latest thinking from the dev team. 
+Join the conversation around MRTK on [Slack](https://holodevelopers.slack.com/).
 
-[Stack Overflow](https://stackoverflow.com/questions/tagged/mrtk) is a great place to ask for how-to using MRTK or troubleshooting an issue. Use the tag "mrtk" for it show up in the developer team's sights.
+Ask questions about using MRRTK on [Stack Overflow](https://stackoverflow.com/questions/tagged/mrtk).
 
-For issues related to Windows Mixed Reality that aren't directly related to the MRTK, check out the [Windows Mixed Reality Developer Forum](https://forums.hololens.com/)
+Search for solution or file a new issue in [GitHub](https://github.com/Microsoft/MixedRealityToolkit-Unity/issues) if you find something broken in MRTK code.
 
-You can also check out our [Reddit channel](https://www.reddit.com/r/Mixed_Reality_Toolkit/) 
+Deep dive into project plan and learn how you can contribute to MRTK in our [wiki](https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki).  
+
+Join our weekly community shiproom to hear directly from the feature team. (link to come soon) 
+
+For issues related to Windows Mixed Reality that aren't directly related to the MRTK, check out the [Windows Mixed Reality Developer Forum](https://forums.hololens.com/).
+
 
