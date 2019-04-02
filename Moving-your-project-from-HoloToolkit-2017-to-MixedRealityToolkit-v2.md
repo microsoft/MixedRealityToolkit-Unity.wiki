@@ -8,7 +8,7 @@
 |---------------------------|----------|-----------|
 | Type                      | Specific events for buttons, with input type info when relevant. | Action / Gesture based input, passed along via events. |
 | Setup                     | Place the InputManager in the scene. | Enable the input system in the Configuration Profile and specify a concrete input system type. |
-| Configuration             |  | Configured via the Mixed Reality Input System Profile and its related profile, listed below. |
+| Configuration             | Configured in the Inspector, on each individual script in the scene. | Configured via the Mixed Reality Input System Profile and its related profile, listed below. |
 
 Related profiles:
 * Mixed Reality Controller Mapping Profile
