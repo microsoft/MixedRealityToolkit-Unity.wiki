@@ -9,8 +9,6 @@
 **Contributing**
 * [[How to Contribute]]
 * [[Feedback Channels]]
-* [[Code Organization]]
-* [[Coding Guidelines]]
 * [[Branch Guide]]
 * [[Smoke Test]]
 * [[Extension Guidelines]]
