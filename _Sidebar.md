@@ -10,6 +10,4 @@
 * [[How to Contribute]]
 * [[Feedback Channels]]
 * [[Branch Guide]]
-* [[Smoke Test]]
-* [[Extension Guidelines]]
 * [[Contributor License Agreement]]
