@@ -5,8 +5,6 @@
 * [[Project Process]]
 * [[Iteration Plans]]
 * [[Issue Tracking]]
-* [[Release Process]]
-* [[Running the Endgame]]
 
 **Contributing**
 * [[How to Contribute]]
