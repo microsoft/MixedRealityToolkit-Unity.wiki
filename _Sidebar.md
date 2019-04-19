@@ -11,7 +11,6 @@
 * [[Feedback Channels]]
 * [[Code Organization]]
 * [[Coding Guidelines]]
-* [[Coding Standards]]
 * [[Branch Guide]]
 * [[Smoke Test]]
 * [[Extension Guidelines]]
