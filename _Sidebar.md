@@ -1,6 +1,6 @@
 [[Home]]
 
-[[ShipRoom Notes]]
+[[Shiproom Notes]]
 
 **Project Management**
 * [[Roadmap]]
