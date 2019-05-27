@@ -7,7 +7,7 @@ We also talked about //BUILD and Jackson/Julia/Andrei’s presentations at BUILD
 
 Then we had some questions about nuget and where that is. Niall said we're a week or two out from going live but we don't have a set timeline yet because we are still discovering more complexity.
 
-We also talked about Oculus Quest. People that have tried it said it was qutie good, though the headset is heavier than Rift by 100 grams. Beat Saber in Oculus Quest is great. People expressed a desire to add Quest as a supported platform, not just as an extension but as part of core MRTK.
+We also talked about Oculus Quest. People that have tried it said it was quite good, though the headset is heavier than Rift by 100 grams. Beat Saber in Oculus Quest is great. People expressed a desire to add Quest as a supported platform, not just as an extension but as part of core MRTK. We created issue [4549](https://github.com/microsoft/MixedRealityToolkit-Unity/issues/4549) to track this request.
 
 And finally, people asked about Leap Motion support in MRTK. There was a desire for more transparency about where we are at. Also, Jesse shared some cool links from @tarukosu of [leap motion in MRTK](https://twitter.com/tarukosu/status/1131032151200190464?s=21) and on [HoloLens](https://twitter.com/tarukosu/status/1131077768869892096?s=21).
 
