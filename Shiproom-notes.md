@@ -9,7 +9,7 @@ Then we had some questions about nuget and where that is. Niall said we're a wee
 
 We also talked about Oculus Quest. People that have tried it said it was quite good, though the headset is heavier than Rift by 100 grams. Beat Saber in Oculus Quest is great. People expressed a desire to add Quest as a supported platform, not just as an extension but as part of core MRTK. We created issue [4549](https://github.com/microsoft/MixedRealityToolkit-Unity/issues/4549) to track this request.
 
-And finally, people asked about Leap Motion support in MRTK. There was a desire for more transparency about where we are at. Also, Jesse shared some cool links from @tarukosu of [leap motion in MRTK](https://twitter.com/tarukosu/status/1131032151200190464?s=21) and on [HoloLens](https://twitter.com/tarukosu/status/1131077768869892096?s=21).
+And finally, people asked about Leap Motion support in MRTK. There was a desire for more transparency about where we are at. Also, Jesse shared some cool links from @tarukosu of [leap motion in MRTK](https://twitter.com/tarukosu/status/1131032151200190464?s=21) and on [HoloLens](https://twitter.com/tarukosu/status/1131077768869892096?s=21). Also, this code has now been released on github [Leap Motion Input with MRTK](https://github.com/HoloLabInc/LeapMotionInputForMRTK)
 
 # January 16, 2019
 
