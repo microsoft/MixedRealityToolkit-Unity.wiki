@@ -1,4 +1,4 @@
-Some features the MRTK team works on appear to have a lot of initial value even if we haven’t fully fleshed out the details. For these types of features, we want the community to get a chance to see them and get value out of them early. Because they are early in the cycle, we label them as experimental to indicate that they are still evolving, and subject to change over time.
+Some features the MRTK team works on appear to have a lot of initial value even if we haven’t fully fleshed out the details. For these types of features, we want the community to get a chance to see them early. Because they are early in the cycle, we label them as experimental to indicate that they are still evolving, and subject to change over time.
 
 > **Experimental UI/UX features are new as of the upcoming MRTK RC2 release.** You will see these features published under `MixedRealityToolkit.SDK\Experimental` and `MixedRealityToolkit.Examples\Experimental` folders. These features are in mrtk_development as of commit [8e7aba9](https://github.com/microsoft/MixedRealityToolkit-Unity/commit/8e7aba9157687421c437b694beb6760c3270d765) and will be in the RC2 release.
     
