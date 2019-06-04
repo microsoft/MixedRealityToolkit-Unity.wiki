@@ -4,23 +4,26 @@ Some features the MRTK team works on appear to have a lot of initial value even 
 
 ### What to expect from an experimental feature
 If a component is marked experimental you can expect the following:
-- You can expect an example scene demonstrating usage, located under `MixedRealityToolkit.Examples` subfolder
+- You can expect an example scene demonstrating usage, located under `MixedRealityToolkit.Examples\Experimental` subfolder
 - Experimental features may not have docs.
-- They probably don't have tests
+- They probably don't have tests.
 - Experimental features are subject to change. 
 
 
-### How to contribute an Experimental feature
-#### Experimental code should live in a separate folder
- Make sure to mirror the same folder structure of MRTK. [You can use the following PR as an example](https://github.com/microsoft/MixedRealityToolkit-Unity/pull/4532). In that PR the experimental code went into:
+# How to contribute an Experimental feature
+### Experimental code should live in a separate folder
+ Make sure to mirror the same folder structure of MRTK. [You can use the following PR as an example](https://github.com/microsoft/MixedRealityToolkit-Unity/pull/4532). 
+
+
+In that PR the experimental code went into:
 `MRTK.SDK/Experimental/Features/Utilities/Solvers/HandConstraintPalmUp.cs`
 
 The example scene went into:
 `MRTK.Examples/Experimental/HandTracking/Scenes/HandBasedMenuExample.unity`
 
-TODO: explain alternatives we considered here.
+> We considered not having a single Experimental root folder and instead putting Experimental under say `MRTK.Examples/HandTracking/Scenes/Experimental/HandBasedMenuExample.unity`. We decided to go with folders at the base to make the experimental features easier to discover.
 
-#### Experimental Code should be in a special namespace
+### Experimental Code should be in a special namespace
 Ensure that the experimental code lives in an experimental namespace that matches the non-experimental location. For example, 
 if your component is part of solvers at `Microsoft.MixedReality.Toolkit.Utilities.Solvers`, its namespace should be `Microsoft.MixedReality.Toolkit.Experimental.Utilities.Solvers`.
 
