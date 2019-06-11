@@ -7,7 +7,7 @@
 * [[Project Process]]
 * [[Iteration Plans]]
 * [[Issue Tracking]]
-* [[Experimental UI/UX Features]]
+* [[Experimental Features]]
 
 **Contributing**
 * [[How to Contribute]]
