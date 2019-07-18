@@ -9,7 +9,7 @@ Please refer to the sidebar for details on Project Management and Contributing t
 
 If you are looking for information on how to use MRTK please see our [Documentation site](https://microsoft.github.io/MixedRealityToolkit-Unity/Documentation/GettingStartedWithTheMRTK.html)
 
-If you are looking to learn about architecture of MRTK , please see our [Architecture Docs](https://microsoft.github.io/MixedRealityToolkit-Unity/Documentation/Architecture/SpatialAwareness/SpatialAwarenessSystemArchitecture.html)
+If you are looking to learn about architecture of MRTK , please see our [Architecture Docs](https://microsoft.github.io/MixedRealityToolkit-Unity/Documentation/Architecture/Overview.html)
 
 # Feedback Channels 
 
