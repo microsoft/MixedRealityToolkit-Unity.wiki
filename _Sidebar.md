@@ -4,7 +4,7 @@
 
 **Project Management**
 * [[Roadmap]]
-* [[Project Process]]
+* [[Planning Process]]
 * [[Iteration Plans]]
 * [[Issue Tracking]]
 
