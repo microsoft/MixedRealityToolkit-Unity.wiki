@@ -6,8 +6,5 @@ Some of the most valuable pieces of feedback on the Mixed Reality Toolkit is to 
 
 Please see [[How to Contribute]] for more details on the information requested when 'Opening a Bug' or 'Opening a Suggestion'.
 
-## Windows Mixed Reality Developer Forum
-For issues related to Windows Mixed Reality that aren't directly related to the MRTK, check out the [Windows Mixed Reality Developer Forum](https://forums.hololens.com/)
-
 ## HoloDevelopers Slack Channel
 A large community of both Microsoft and non-Microsoft HoloLens and Augmented Reality developers also have a [Slack Channel](https://holodevelopers.slack.com/). To gain immediate access, feel free to request an [invite](https://holodevelopersslack.azurewebsites.net/)!
